@@ -1,0 +1,501 @@
+﻿ProductKey,SKU,ProductName,Category,Subcategory,Brand,UnitCost,ListPrice,LaunchDate,IsActive
+1,SKU-00001,Home Electronics Item 001,Electronics,Home Electronics,EverGreen,1669.24,2973.44,2021-10-17,1
+2,SKU-00002,Storage Item 002,Home & Kitchen,Storage,Orbit,1248.43,1924.27,2024-05-10,1
+3,SKU-00003,Women Item 003,Fashion,Women,UrbanPeak,98.68,181.19,2024-10-04,1
+4,SKU-00004,Skincare Item 004,Beauty,Skincare,NileChoice,1609.52,2626.12,2023-02-28,1
+5,SKU-00005,Snacks Item 005,Grocery,Snacks,NileChoice,1465.9,1773.89,2023-01-19,0
+6,SKU-00006,Computing Item 006,Electronics,Computing,NovaPlus,1815.34,3062.85,2022-03-13,1
+7,SKU-00007,Small Appliances Item 007,Home & Kitchen,Small Appliances,CairoSelect,1606.18,2529.8,2024-08-05,1
+8,SKU-00008,Men Item 008,Fashion,Men,Orbit,835.69,1481.89,2024-05-30,1
+9,SKU-00009,Fragrance Item 009,Beauty,Fragrance,DailyBasics,1198.48,2079.83,2023-06-19,1
+10,SKU-00010,Household Item 010,Grocery,Household,EverGreen,155.33,253.44,2022-06-28,1
+11,SKU-00011,Mobile Accessories Item 011,Electronics,Mobile Accessories,DailyBasics,1764.69,3114.73,2022-02-04,1
+12,SKU-00012,Cookware Item 012,Home & Kitchen,Cookware,HomeNest,1536.23,2297.51,2024-07-25,1
+13,SKU-00013,Accessories Item 013,Fashion,Accessories,UrbanPeak,109.06,188.08,2024-10-19,1
+14,SKU-00014,Personal Care Item 014,Beauty,Personal Care,DailyBasics,769.95,1278.24,2022-10-26,1
+15,SKU-00015,Packaged Food Item 015,Grocery,Packaged Food,Orbit,1157.61,1678.18,2023-06-16,1
+16,SKU-00016,Audio Item 016,Electronics,Audio,NovaPlus,1506.5,1795.49,2020-07-02,1
+17,SKU-00017,Home Decor Item 017,Home & Kitchen,Home Decor,NileChoice,1109.64,1475.13,2023-09-22,0
+18,SKU-00018,Shoes Item 018,Fashion,Shoes,EverGreen,1040.22,1885.7,2022-03-24,1
+19,SKU-00019,Haircare Item 019,Beauty,Haircare,DailyBasics,1966.48,2761.05,2023-01-17,0
+20,SKU-00020,Beverages Item 020,Grocery,Beverages,NovaPlus,721.98,1243.9,2023-08-17,1
+21,SKU-00021,Home Electronics Item 021,Electronics,Home Electronics,Orbit,1325.28,2054.74,2020-06-27,1
+22,SKU-00022,Storage Item 022,Home & Kitchen,Storage,UrbanPeak,919.38,1394.72,2023-07-10,1
+23,SKU-00023,Women Item 023,Fashion,Women,Orbit,1929.44,2519.65,2023-07-25,1
+24,SKU-00024,Skincare Item 024,Beauty,Skincare,NovaPlus,566.14,936.69,2023-03-23,1
+25,SKU-00025,Snacks Item 025,Grocery,Snacks,NovaPlus,1498.85,1860.31,2024-11-06,1
+26,SKU-00026,Computing Item 026,Electronics,Computing,UrbanPeak,2165.79,3394.08,2021-05-04,1
+27,SKU-00027,Small Appliances Item 027,Home & Kitchen,Small Appliances,NovaPlus,1811.67,3267.62,2023-02-27,0
+28,SKU-00028,Men Item 028,Fashion,Men,HomeNest,663.96,967.73,2022-01-30,1
+29,SKU-00029,Fragrance Item 029,Beauty,Fragrance,EverGreen,619.92,1090.9,2021-08-21,1
+30,SKU-00030,Household Item 030,Grocery,Household,EverGreen,795.97,1251.84,2022-11-02,1
+31,SKU-00031,Mobile Accessories Item 031,Electronics,Mobile Accessories,Orbit,558.45,903.65,2023-06-12,1
+32,SKU-00032,Cookware Item 032,Home & Kitchen,Cookware,UrbanPeak,608.67,877.28,2022-01-04,1
+33,SKU-00033,Accessories Item 033,Fashion,Accessories,Orbit,527.59,681.07,2021-01-16,1
+34,SKU-00034,Personal Care Item 034,Beauty,Personal Care,NovaPlus,1604.7,2697.78,2025-01-08,1
+35,SKU-00035,Packaged Food Item 035,Grocery,Packaged Food,UrbanPeak,1637.79,2330.04,2020-01-15,1
+36,SKU-00036,Audio Item 036,Electronics,Audio,EverGreen,1109.35,1692.88,2023-09-11,1
+37,SKU-00037,Home Decor Item 037,Home & Kitchen,Home Decor,NovaPlus,689.19,1269.45,2025-01-12,1
+38,SKU-00038,Shoes Item 038,Fashion,Shoes,Orbit,1704.05,2842.91,2021-07-22,1
+39,SKU-00039,Haircare Item 039,Beauty,Haircare,NileChoice,599.96,866.02,2024-03-27,1
+40,SKU-00040,Beverages Item 040,Grocery,Beverages,CairoSelect,1734.03,2140.31,2021-05-01,1
+41,SKU-00041,Home Electronics Item 041,Electronics,Home Electronics,CairoSelect,1986.67,2880.57,2021-10-10,1
+42,SKU-00042,Storage Item 042,Home & Kitchen,Storage,CairoSelect,763.39,1174.26,2025-07-10,1
+43,SKU-00043,Women Item 043,Fashion,Women,DailyBasics,660.83,998.27,2024-12-05,1
+44,SKU-00044,Skincare Item 044,Beauty,Skincare,EverGreen,431.13,523.63,2023-04-07,1
+45,SKU-00045,Snacks Item 045,Grocery,Snacks,UrbanPeak,654.42,799.37,2024-05-03,1
+46,SKU-00046,Computing Item 046,Electronics,Computing,NileChoice,263.02,321.58,2024-10-09,1
+47,SKU-00047,Small Appliances Item 047,Home & Kitchen,Small Appliances,DailyBasics,495.76,676.87,2023-03-24,1
+48,SKU-00048,Men Item 048,Fashion,Men,CairoSelect,1057.02,1844.34,2021-02-03,1
+49,SKU-00049,Fragrance Item 049,Beauty,Fragrance,UrbanPeak,561.32,890.19,2021-05-11,1
+50,SKU-00050,Household Item 050,Grocery,Household,CairoSelect,472.44,729.53,2021-10-16,1
+51,SKU-00051,Mobile Accessories Item 051,Electronics,Mobile Accessories,HomeNest,687.67,1075.01,2025-09-19,1
+52,SKU-00052,Cookware Item 052,Home & Kitchen,Cookware,NileChoice,1565.01,2683.88,2020-07-07,0
+53,SKU-00053,Accessories Item 053,Fashion,Accessories,EverGreen,1351.04,1933.74,2021-02-24,1
+54,SKU-00054,Personal Care Item 054,Beauty,Personal Care,NileChoice,132.67,232.5,2025-02-06,1
+55,SKU-00055,Packaged Food Item 055,Grocery,Packaged Food,HomeNest,877.1,1579.67,2025-05-25,0
+56,SKU-00056,Audio Item 056,Electronics,Audio,CairoSelect,2085.27,2976.62,2022-11-26,1
+57,SKU-00057,Home Decor Item 057,Home & Kitchen,Home Decor,HomeNest,827.1,1029.12,2021-02-04,1
+58,SKU-00058,Shoes Item 058,Fashion,Shoes,NovaPlus,1211.89,2078.14,2023-03-08,1
+59,SKU-00059,Haircare Item 059,Beauty,Haircare,NileChoice,1836.47,2926.9,2020-03-02,1
+60,SKU-00060,Beverages Item 060,Grocery,Beverages,NileChoice,223.35,371.27,2024-12-26,1
+61,SKU-00061,Home Electronics Item 061,Electronics,Home Electronics,CairoSelect,1497.96,2709.17,2021-11-06,1
+62,SKU-00062,Storage Item 062,Home & Kitchen,Storage,Orbit,1209.2,2217.93,2022-09-23,1
+63,SKU-00063,Women Item 063,Fashion,Women,DailyBasics,1948.53,2910.82,2022-06-25,1
+64,SKU-00064,Skincare Item 064,Beauty,Skincare,NileChoice,902.31,1265.57,2022-11-04,1
+65,SKU-00065,Snacks Item 065,Grocery,Snacks,HomeNest,537.83,770.25,2022-06-24,1
+66,SKU-00066,Computing Item 066,Electronics,Computing,NileChoice,957.12,1734.1,2020-08-07,1
+67,SKU-00067,Small Appliances Item 067,Home & Kitchen,Small Appliances,DailyBasics,223.26,313.56,2022-02-02,1
+68,SKU-00068,Men Item 068,Fashion,Men,HomeNest,133.27,188.15,2022-04-28,1
+69,SKU-00069,Fragrance Item 069,Beauty,Fragrance,Orbit,549.77,716.73,2021-03-18,1
+70,SKU-00070,Household Item 070,Grocery,Household,EverGreen,1261.14,1570.46,2020-10-22,1
+71,SKU-00071,Mobile Accessories Item 071,Electronics,Mobile Accessories,EverGreen,1366.9,2324.05,2020-05-25,1
+72,SKU-00072,Cookware Item 072,Home & Kitchen,Cookware,Orbit,1671.93,2342.56,2023-09-02,1
+73,SKU-00073,Accessories Item 073,Fashion,Accessories,NileChoice,617.98,884.71,2022-03-21,1
+74,SKU-00074,Personal Care Item 074,Beauty,Personal Care,EverGreen,1446.26,1730.06,2024-12-21,1
+75,SKU-00075,Packaged Food Item 075,Grocery,Packaged Food,NileChoice,1003.99,1459.56,2025-07-08,1
+76,SKU-00076,Audio Item 076,Electronics,Audio,Orbit,1752.81,2733.0,2022-10-20,1
+77,SKU-00077,Home Decor Item 077,Home & Kitchen,Home Decor,DailyBasics,1604.71,1900.56,2021-03-25,1
+78,SKU-00078,Shoes Item 078,Fashion,Shoes,NovaPlus,771.5,1000.31,2020-04-25,1
+79,SKU-00079,Haircare Item 079,Beauty,Haircare,NileChoice,1565.66,2152.38,2021-09-25,1
+80,SKU-00080,Beverages Item 080,Grocery,Beverages,NileChoice,1468.89,2584.41,2024-06-02,1
+81,SKU-00081,Home Electronics Item 081,Electronics,Home Electronics,NovaPlus,230.78,425.78,2025-05-08,1
+82,SKU-00082,Storage Item 082,Home & Kitchen,Storage,UrbanPeak,1523.96,2765.52,2021-02-08,1
+83,SKU-00083,Women Item 083,Fashion,Women,DailyBasics,922.1,1265.31,2025-04-02,1
+84,SKU-00084,Skincare Item 084,Beauty,Skincare,HomeNest,1005.12,1796.45,2020-08-20,1
+85,SKU-00085,Snacks Item 085,Grocery,Snacks,Orbit,1637.31,2059.8,2022-06-24,1
+86,SKU-00086,Computing Item 086,Electronics,Computing,DailyBasics,1550.53,1836.59,2024-10-14,1
+87,SKU-00087,Small Appliances Item 087,Home & Kitchen,Small Appliances,DailyBasics,595.87,988.28,2024-02-10,1
+88,SKU-00088,Men Item 088,Fashion,Men,DailyBasics,1744.94,2444.48,2020-10-13,0
+89,SKU-00089,Fragrance Item 089,Beauty,Fragrance,NileChoice,248.59,396.24,2023-02-23,1
+90,SKU-00090,Household Item 090,Grocery,Household,NovaPlus,370.15,459.33,2020-06-29,1
+91,SKU-00091,Mobile Accessories Item 091,Electronics,Mobile Accessories,NileChoice,1564.93,2702.32,2021-12-19,0
+92,SKU-00092,Cookware Item 092,Home & Kitchen,Cookware,NovaPlus,743.48,1339.61,2024-12-22,1
+93,SKU-00093,Accessories Item 093,Fashion,Accessories,DailyBasics,289.41,503.42,2021-07-30,1
+94,SKU-00094,Personal Care Item 094,Beauty,Personal Care,CairoSelect,531.23,978.87,2022-08-30,1
+95,SKU-00095,Packaged Food Item 095,Grocery,Packaged Food,NovaPlus,365.99,460.3,2021-03-10,1
+96,SKU-00096,Audio Item 096,Electronics,Audio,HomeNest,138.43,167.96,2023-03-22,1
+97,SKU-00097,Home Decor Item 097,Home & Kitchen,Home Decor,HomeNest,1985.17,3318.01,2021-11-15,1
+98,SKU-00098,Shoes Item 098,Fashion,Shoes,UrbanPeak,588.27,880.72,2023-06-11,1
+99,SKU-00099,Haircare Item 099,Beauty,Haircare,Orbit,439.48,724.05,2020-11-25,1
+100,SKU-00100,Beverages Item 100,Grocery,Beverages,DailyBasics,1189.35,1704.34,2025-03-24,1
+101,SKU-00101,Home Electronics Item 101,Electronics,Home Electronics,HomeNest,489.06,665.14,2021-12-23,1
+102,SKU-00102,Storage Item 102,Home & Kitchen,Storage,NileChoice,679.16,965.77,2022-06-11,1
+103,SKU-00103,Women Item 103,Fashion,Women,UrbanPeak,2007.51,3285.19,2023-06-27,1
+104,SKU-00104,Skincare Item 104,Beauty,Skincare,Orbit,1431.24,1895.54,2022-06-05,1
+105,SKU-00105,Snacks Item 105,Grocery,Snacks,HomeNest,1997.23,3049.72,2022-12-14,1
+106,SKU-00106,Computing Item 106,Electronics,Computing,HomeNest,366.55,635.44,2021-02-19,1
+107,SKU-00107,Small Appliances Item 107,Home & Kitchen,Small Appliances,UrbanPeak,540.22,974.25,2020-06-08,1
+108,SKU-00108,Men Item 108,Fashion,Men,EverGreen,383.6,571.3,2022-11-06,1
+109,SKU-00109,Fragrance Item 109,Beauty,Fragrance,CairoSelect,1200.35,1930.14,2025-05-04,1
+110,SKU-00110,Household Item 110,Grocery,Household,NovaPlus,360.65,600.09,2024-03-24,0
+111,SKU-00111,Mobile Accessories Item 111,Electronics,Mobile Accessories,UrbanPeak,1913.88,3444.03,2023-08-04,1
+112,SKU-00112,Cookware Item 112,Home & Kitchen,Cookware,Orbit,2119.54,3541.77,2023-04-12,0
+113,SKU-00113,Accessories Item 113,Fashion,Accessories,NovaPlus,2123.72,3166.55,2024-08-31,1
+114,SKU-00114,Personal Care Item 114,Beauty,Personal Care,EverGreen,1119.56,1633.61,2022-06-16,1
+115,SKU-00115,Packaged Food Item 115,Grocery,Packaged Food,UrbanPeak,124.15,165.53,2020-05-09,1
+116,SKU-00116,Audio Item 116,Electronics,Audio,NovaPlus,1675.55,1980.81,2024-12-10,1
+117,SKU-00117,Home Decor Item 117,Home & Kitchen,Home Decor,Orbit,1074.42,1418.87,2022-03-15,1
+118,SKU-00118,Shoes Item 118,Fashion,Shoes,CairoSelect,1001.83,1276.61,2023-06-30,1
+119,SKU-00119,Haircare Item 119,Beauty,Haircare,NileChoice,850.98,1398.09,2022-11-25,1
+120,SKU-00120,Beverages Item 120,Grocery,Beverages,CairoSelect,501.03,700.37,2020-05-24,1
+121,SKU-00121,Home Electronics Item 121,Electronics,Home Electronics,HomeNest,916.86,1119.21,2025-04-15,1
+122,SKU-00122,Storage Item 122,Home & Kitchen,Storage,EverGreen,740.54,1286.88,2024-02-25,1
+123,SKU-00123,Women Item 123,Fashion,Women,NovaPlus,1175.13,2125.72,2020-03-13,1
+124,SKU-00124,Skincare Item 124,Beauty,Skincare,CairoSelect,2192.52,3415.64,2025-07-13,1
+125,SKU-00125,Snacks Item 125,Grocery,Snacks,HomeNest,1667.61,2391.68,2025-01-27,1
+126,SKU-00126,Computing Item 126,Electronics,Computing,NovaPlus,1947.34,2853.36,2025-03-14,1
+127,SKU-00127,Small Appliances Item 127,Home & Kitchen,Small Appliances,CairoSelect,1957.1,3423.33,2024-10-12,1
+128,SKU-00128,Men Item 128,Fashion,Men,Orbit,2158.64,3327.85,2023-01-15,1
+129,SKU-00129,Fragrance Item 129,Beauty,Fragrance,NovaPlus,773.11,1313.44,2020-07-09,1
+130,SKU-00130,Household Item 130,Grocery,Household,CairoSelect,2056.53,3514.6,2024-05-21,1
+131,SKU-00131,Mobile Accessories Item 131,Electronics,Mobile Accessories,Orbit,1323.5,1971.22,2024-05-28,1
+132,SKU-00132,Cookware Item 132,Home & Kitchen,Cookware,UrbanPeak,115.92,142.57,2020-04-19,1
+133,SKU-00133,Accessories Item 133,Fashion,Accessories,NileChoice,854.68,1382.83,2021-01-31,1
+134,SKU-00134,Personal Care Item 134,Beauty,Personal Care,CairoSelect,41.2,75.3,2023-03-07,1
+135,SKU-00135,Packaged Food Item 135,Grocery,Packaged Food,DailyBasics,743.18,962.24,2022-11-23,1
+136,SKU-00136,Audio Item 136,Electronics,Audio,HomeNest,815.46,1223.25,2023-02-02,1
+137,SKU-00137,Home Decor Item 137,Home & Kitchen,Home Decor,DailyBasics,2158.02,3339.59,2021-06-14,1
+138,SKU-00138,Shoes Item 138,Fashion,Shoes,Orbit,64.97,118.19,2025-01-02,1
+139,SKU-00139,Haircare Item 139,Beauty,Haircare,UrbanPeak,1357.58,2062.79,2022-08-31,1
+140,SKU-00140,Beverages Item 140,Grocery,Beverages,HomeNest,1242.83,1677.8,2025-09-16,1
+141,SKU-00141,Home Electronics Item 141,Electronics,Home Electronics,CairoSelect,2166.99,3480.35,2020-06-01,1
+142,SKU-00142,Storage Item 142,Home & Kitchen,Storage,HomeNest,1060.28,1881.47,2025-06-30,1
+143,SKU-00143,Women Item 143,Fashion,Women,DailyBasics,1596.02,1940.71,2023-11-09,1
+144,SKU-00144,Skincare Item 144,Beauty,Skincare,HomeNest,2135.25,3764.0,2021-02-24,1
+145,SKU-00145,Snacks Item 145,Grocery,Snacks,Orbit,1684.02,2407.86,2022-02-25,1
+146,SKU-00146,Computing Item 146,Electronics,Computing,Orbit,1428.41,1909.56,2024-08-12,1
+147,SKU-00147,Small Appliances Item 147,Home & Kitchen,Small Appliances,UrbanPeak,1116.5,1594.2,2020-06-12,1
+148,SKU-00148,Men Item 148,Fashion,Men,EverGreen,1107.25,1879.8,2020-11-16,1
+149,SKU-00149,Fragrance Item 149,Beauty,Fragrance,DailyBasics,1132.32,1835.78,2023-07-04,1
+150,SKU-00150,Household Item 150,Grocery,Household,NileChoice,850.76,1441.55,2022-04-26,1
+151,SKU-00151,Mobile Accessories Item 151,Electronics,Mobile Accessories,HomeNest,606.05,966.73,2020-10-02,1
+152,SKU-00152,Cookware Item 152,Home & Kitchen,Cookware,DailyBasics,1008.03,1855.51,2020-07-15,1
+153,SKU-00153,Accessories Item 153,Fashion,Accessories,UrbanPeak,531.39,921.73,2024-05-21,1
+154,SKU-00154,Personal Care Item 154,Beauty,Personal Care,CairoSelect,485.5,799.11,2022-05-23,1
+155,SKU-00155,Packaged Food Item 155,Grocery,Packaged Food,NovaPlus,1632.82,2471.95,2024-07-25,1
+156,SKU-00156,Audio Item 156,Electronics,Audio,Orbit,1085.38,2007.59,2023-10-05,1
+157,SKU-00157,Home Decor Item 157,Home & Kitchen,Home Decor,HomeNest,1394.19,2253.46,2020-02-21,1
+158,SKU-00158,Shoes Item 158,Fashion,Shoes,DailyBasics,957.4,1232.18,2021-06-16,1
+159,SKU-00159,Haircare Item 159,Beauty,Haircare,DailyBasics,1529.13,2196.11,2022-11-23,1
+160,SKU-00160,Beverages Item 160,Grocery,Beverages,HomeNest,1124.66,1597.56,2024-02-10,1
+161,SKU-00161,Home Electronics Item 161,Electronics,Home Electronics,CairoSelect,656.05,1073.84,2023-06-06,1
+162,SKU-00162,Storage Item 162,Home & Kitchen,Storage,HomeNest,589.98,954.74,2023-08-09,1
+163,SKU-00163,Women Item 163,Fashion,Women,DailyBasics,553.35,768.59,2025-01-30,0
+164,SKU-00164,Skincare Item 164,Beauty,Skincare,NileChoice,1201.53,2000.0,2024-02-05,1
+165,SKU-00165,Snacks Item 165,Grocery,Snacks,NovaPlus,167.38,265.59,2020-08-02,1
+166,SKU-00166,Computing Item 166,Electronics,Computing,Orbit,788.49,1397.62,2024-06-21,0
+167,SKU-00167,Small Appliances Item 167,Home & Kitchen,Small Appliances,UrbanPeak,848.6,1264.75,2025-04-22,1
+168,SKU-00168,Men Item 168,Fashion,Men,NovaPlus,1438.27,1784.73,2025-05-01,1
+169,SKU-00169,Fragrance Item 169,Beauty,Fragrance,NileChoice,1130.09,1843.05,2023-07-03,1
+170,SKU-00170,Household Item 170,Grocery,Household,NovaPlus,37.4,59.11,2022-08-14,1
+171,SKU-00171,Mobile Accessories Item 171,Electronics,Mobile Accessories,EverGreen,1082.43,1800.73,2022-07-10,1
+172,SKU-00172,Cookware Item 172,Home & Kitchen,Cookware,UrbanPeak,110.39,177.81,2023-11-09,1
+173,SKU-00173,Accessories Item 173,Fashion,Accessories,CairoSelect,591.43,923.59,2023-05-28,1
+174,SKU-00174,Personal Care Item 174,Beauty,Personal Care,Orbit,137.11,190.14,2024-02-10,1
+175,SKU-00175,Packaged Food Item 175,Grocery,Packaged Food,NileChoice,1830.59,3205.99,2025-07-17,1
+176,SKU-00176,Audio Item 176,Electronics,Audio,EverGreen,1112.76,1816.45,2022-10-05,1
+177,SKU-00177,Home Decor Item 177,Home & Kitchen,Home Decor,CairoSelect,508.43,765.13,2022-07-22,1
+178,SKU-00178,Shoes Item 178,Fashion,Shoes,CairoSelect,2154.57,3962.86,2020-11-13,1
+179,SKU-00179,Haircare Item 179,Beauty,Haircare,NovaPlus,845.21,1153.66,2022-05-22,1
+180,SKU-00180,Beverages Item 180,Grocery,Beverages,NovaPlus,370.13,530.8,2024-11-16,1
+181,SKU-00181,Home Electronics Item 181,Electronics,Home Electronics,EverGreen,1746.39,2844.84,2020-02-29,1
+182,SKU-00182,Storage Item 182,Home & Kitchen,Storage,Orbit,1059.28,1323.79,2020-08-03,1
+183,SKU-00183,Women Item 183,Fashion,Women,HomeNest,830.52,1343.73,2025-07-11,1
+184,SKU-00184,Skincare Item 184,Beauty,Skincare,CairoSelect,854.24,1574.21,2024-11-15,1
+185,SKU-00185,Snacks Item 185,Grocery,Snacks,Orbit,1361.16,2144.36,2025-05-31,1
+186,SKU-00186,Computing Item 186,Electronics,Computing,UrbanPeak,1262.55,1862.25,2024-06-25,1
+187,SKU-00187,Small Appliances Item 187,Home & Kitchen,Small Appliances,HomeNest,352.6,595.31,2021-05-10,1
+188,SKU-00188,Men Item 188,Fashion,Men,EverGreen,162.7,206.23,2025-02-10,1
+189,SKU-00189,Fragrance Item 189,Beauty,Fragrance,DailyBasics,628.67,986.66,2021-07-31,1
+190,SKU-00190,Household Item 190,Grocery,Household,HomeNest,1800.27,2742.74,2021-12-01,1
+191,SKU-00191,Mobile Accessories Item 191,Electronics,Mobile Accessories,CairoSelect,1937.33,3232.54,2024-04-19,1
+192,SKU-00192,Cookware Item 192,Home & Kitchen,Cookware,CairoSelect,258.73,470.31,2023-02-13,1
+193,SKU-00193,Accessories Item 193,Fashion,Accessories,UrbanPeak,1636.81,2920.39,2020-12-30,1
+194,SKU-00194,Personal Care Item 194,Beauty,Personal Care,HomeNest,256.02,342.6,2024-07-02,1
+195,SKU-00195,Packaged Food Item 195,Grocery,Packaged Food,CairoSelect,161.12,279.7,2022-06-14,1
+196,SKU-00196,Audio Item 196,Electronics,Audio,NovaPlus,1775.38,2413.33,2020-11-09,1
+197,SKU-00197,Home Decor Item 197,Home & Kitchen,Home Decor,UrbanPeak,1693.59,3018.48,2024-06-12,1
+198,SKU-00198,Shoes Item 198,Fashion,Shoes,NileChoice,1853.2,3378.71,2021-12-23,1
+199,SKU-00199,Haircare Item 199,Beauty,Haircare,NovaPlus,1559.09,2237.51,2023-12-15,1
+200,SKU-00200,Beverages Item 200,Grocery,Beverages,DailyBasics,1688.32,2408.48,2020-07-31,1
+201,SKU-00201,Home Electronics Item 201,Electronics,Home Electronics,HomeNest,598.69,888.11,2024-07-18,1
+202,SKU-00202,Storage Item 202,Home & Kitchen,Storage,NovaPlus,815.38,1130.29,2020-12-30,1
+203,SKU-00203,Women Item 203,Fashion,Women,DailyBasics,949.02,1234.57,2024-01-20,1
+204,SKU-00204,Skincare Item 204,Beauty,Skincare,NovaPlus,150.67,246.72,2022-06-15,1
+205,SKU-00205,Snacks Item 205,Grocery,Snacks,CairoSelect,48.69,58.26,2020-05-01,0
+206,SKU-00206,Computing Item 206,Electronics,Computing,EverGreen,946.37,1387.86,2020-12-24,1
+207,SKU-00207,Small Appliances Item 207,Home & Kitchen,Small Appliances,NileChoice,1393.09,1803.61,2020-03-05,1
+208,SKU-00208,Men Item 208,Fashion,Men,Orbit,1007.69,1657.94,2024-03-01,0
+209,SKU-00209,Fragrance Item 209,Beauty,Fragrance,CairoSelect,261.22,482.01,2025-07-14,1
+210,SKU-00210,Household Item 210,Grocery,Household,UrbanPeak,384.99,553.24,2023-04-10,1
+211,SKU-00211,Mobile Accessories Item 211,Electronics,Mobile Accessories,HomeNest,529.26,809.38,2023-03-21,1
+212,SKU-00212,Cookware Item 212,Home & Kitchen,Cookware,Orbit,1018.66,1758.02,2021-06-23,1
+213,SKU-00213,Accessories Item 213,Fashion,Accessories,EverGreen,1537.0,2519.33,2023-12-04,1
+214,SKU-00214,Personal Care Item 214,Beauty,Personal Care,UrbanPeak,335.17,445.88,2023-05-22,1
+215,SKU-00215,Packaged Food Item 215,Grocery,Packaged Food,EverGreen,56.26,76.1,2022-10-07,1
+216,SKU-00216,Audio Item 216,Electronics,Audio,NileChoice,308.67,459.94,2022-09-22,1
+217,SKU-00217,Home Decor Item 217,Home & Kitchen,Home Decor,DailyBasics,497.89,662.86,2025-07-18,1
+218,SKU-00218,Shoes Item 218,Fashion,Shoes,NileChoice,1090.77,1867.4,2020-10-31,1
+219,SKU-00219,Haircare Item 219,Beauty,Haircare,CairoSelect,1046.43,1800.63,2023-09-26,1
+220,SKU-00220,Beverages Item 220,Grocery,Beverages,EverGreen,508.92,619.83,2022-08-26,1
+221,SKU-00221,Home Electronics Item 221,Electronics,Home Electronics,EverGreen,1709.09,3050.23,2024-04-19,1
+222,SKU-00222,Storage Item 222,Home & Kitchen,Storage,NileChoice,1048.82,1688.28,2024-09-28,1
+223,SKU-00223,Women Item 223,Fashion,Women,CairoSelect,2149.95,3910.95,2025-01-17,1
+224,SKU-00224,Skincare Item 224,Beauty,Skincare,Orbit,1946.9,2935.25,2023-10-08,1
+225,SKU-00225,Snacks Item 225,Grocery,Snacks,UrbanPeak,188.84,255.28,2023-04-18,1
+226,SKU-00226,Computing Item 226,Electronics,Computing,Orbit,863.49,1144.23,2021-03-23,1
+227,SKU-00227,Small Appliances Item 227,Home & Kitchen,Small Appliances,Orbit,2008.72,3150.57,2023-08-30,1
+228,SKU-00228,Men Item 228,Fashion,Men,DailyBasics,192.76,229.37,2025-06-09,1
+229,SKU-00229,Fragrance Item 229,Beauty,Fragrance,EverGreen,1528.7,1972.35,2022-12-16,1
+230,SKU-00230,Household Item 230,Grocery,Household,NovaPlus,1727.37,2882.8,2021-12-23,1
+231,SKU-00231,Mobile Accessories Item 231,Electronics,Mobile Accessories,NileChoice,1634.77,2034.23,2023-07-07,1
+232,SKU-00232,Cookware Item 232,Home & Kitchen,Cookware,NileChoice,137.2,197.56,2024-06-28,1
+233,SKU-00233,Accessories Item 233,Fashion,Accessories,UrbanPeak,62.96,110.68,2025-07-02,1
+234,SKU-00234,Personal Care Item 234,Beauty,Personal Care,NovaPlus,437.21,660.79,2024-08-11,1
+235,SKU-00235,Packaged Food Item 235,Grocery,Packaged Food,CairoSelect,136.35,220.44,2024-05-10,1
+236,SKU-00236,Audio Item 236,Electronics,Audio,NileChoice,1864.06,2800.69,2021-04-18,0
+237,SKU-00237,Home Decor Item 237,Home & Kitchen,Home Decor,Orbit,1669.06,2051.81,2023-02-27,1
+238,SKU-00238,Shoes Item 238,Fashion,Shoes,CairoSelect,1709.38,2510.32,2022-04-28,1
+239,SKU-00239,Haircare Item 239,Beauty,Haircare,NileChoice,426.56,628.85,2022-01-16,1
+240,SKU-00240,Beverages Item 240,Grocery,Beverages,Orbit,1659.35,2812.22,2022-07-13,1
+241,SKU-00241,Home Electronics Item 241,Electronics,Home Electronics,NileChoice,880.95,1372.88,2025-02-21,1
+242,SKU-00242,Storage Item 242,Home & Kitchen,Storage,CairoSelect,2134.52,3328.01,2021-10-21,1
+243,SKU-00243,Women Item 243,Fashion,Women,DailyBasics,1089.89,1633.25,2023-06-19,1
+244,SKU-00244,Skincare Item 244,Beauty,Skincare,HomeNest,1537.8,2162.7,2024-05-26,1
+245,SKU-00245,Snacks Item 245,Grocery,Snacks,CairoSelect,2140.78,3522.6,2021-01-30,0
+246,SKU-00246,Computing Item 246,Electronics,Computing,NileChoice,1407.59,2536.07,2022-11-14,1
+247,SKU-00247,Small Appliances Item 247,Home & Kitchen,Small Appliances,DailyBasics,113.71,167.86,2023-07-19,1
+248,SKU-00248,Men Item 248,Fashion,Men,HomeNest,680.8,1116.56,2023-08-21,1
+249,SKU-00249,Fragrance Item 249,Beauty,Fragrance,Orbit,2167.85,3054.33,2024-01-27,1
+250,SKU-00250,Household Item 250,Grocery,Household,NileChoice,156.36,271.7,2020-10-03,0
+251,SKU-00251,Mobile Accessories Item 251,Electronics,Mobile Accessories,EverGreen,1535.28,2125.29,2025-02-13,1
+252,SKU-00252,Cookware Item 252,Home & Kitchen,Cookware,EverGreen,1050.16,1729.22,2020-03-15,1
+253,SKU-00253,Accessories Item 253,Fashion,Accessories,Orbit,857.81,1410.12,2022-05-01,1
+254,SKU-00254,Personal Care Item 254,Beauty,Personal Care,NileChoice,556.66,666.46,2023-10-22,1
+255,SKU-00255,Packaged Food Item 255,Grocery,Packaged Food,EverGreen,742.14,913.12,2025-04-26,0
+256,SKU-00256,Audio Item 256,Electronics,Audio,HomeNest,1805.7,2372.63,2020-01-01,1
+257,SKU-00257,Home Decor Item 257,Home & Kitchen,Home Decor,EverGreen,1292.32,1782.12,2020-03-06,1
+258,SKU-00258,Shoes Item 258,Fashion,Shoes,EverGreen,757.74,908.19,2022-06-28,1
+259,SKU-00259,Haircare Item 259,Beauty,Haircare,CairoSelect,1642.34,2664.75,2022-09-23,1
+260,SKU-00260,Beverages Item 260,Grocery,Beverages,HomeNest,1845.58,3270.45,2025-03-29,0
+261,SKU-00261,Home Electronics Item 261,Electronics,Home Electronics,UrbanPeak,1714.74,2468.81,2025-04-04,0
+262,SKU-00262,Storage Item 262,Home & Kitchen,Storage,HomeNest,1317.74,1581.41,2020-12-18,1
+263,SKU-00263,Women Item 263,Fashion,Women,CairoSelect,896.18,1336.61,2023-01-29,1
+264,SKU-00264,Skincare Item 264,Beauty,Skincare,HomeNest,1188.54,1566.56,2022-03-28,1
+265,SKU-00265,Snacks Item 265,Grocery,Snacks,NovaPlus,1003.89,1327.91,2024-01-06,1
+266,SKU-00266,Computing Item 266,Electronics,Computing,Orbit,2161.06,2757.09,2020-09-01,1
+267,SKU-00267,Small Appliances Item 267,Home & Kitchen,Small Appliances,NovaPlus,949.26,1504.33,2025-02-20,1
+268,SKU-00268,Men Item 268,Fashion,Men,CairoSelect,499.64,637.47,2022-09-15,0
+269,SKU-00269,Fragrance Item 269,Beauty,Fragrance,NileChoice,1748.91,2326.46,2024-02-05,1
+270,SKU-00270,Household Item 270,Grocery,Household,UrbanPeak,870.73,1352.18,2025-07-24,1
+271,SKU-00271,Mobile Accessories Item 271,Electronics,Mobile Accessories,NovaPlus,1091.8,2016.91,2020-07-11,1
+272,SKU-00272,Cookware Item 272,Home & Kitchen,Cookware,CairoSelect,140.8,166.71,2023-11-20,1
+273,SKU-00273,Accessories Item 273,Fashion,Accessories,CairoSelect,1147.89,1493.11,2020-03-13,1
+274,SKU-00274,Personal Care Item 274,Beauty,Personal Care,CairoSelect,1914.26,2729.22,2023-08-11,1
+275,SKU-00275,Packaged Food Item 275,Grocery,Packaged Food,CairoSelect,606.36,737.34,2023-03-06,1
+276,SKU-00276,Audio Item 276,Electronics,Audio,HomeNest,536.86,804.05,2024-02-12,1
+277,SKU-00277,Home Decor Item 277,Home & Kitchen,Home Decor,DailyBasics,1956.67,2859.42,2020-01-22,1
+278,SKU-00278,Shoes Item 278,Fashion,Shoes,EverGreen,105.68,135.12,2022-03-07,1
+279,SKU-00279,Haircare Item 279,Beauty,Haircare,NileChoice,847.32,1446.89,2021-04-11,1
+280,SKU-00280,Beverages Item 280,Grocery,Beverages,DailyBasics,479.22,866.49,2021-12-14,1
+281,SKU-00281,Home Electronics Item 281,Electronics,Home Electronics,NovaPlus,516.03,764.87,2024-09-27,1
+282,SKU-00282,Storage Item 282,Home & Kitchen,Storage,NileChoice,1219.31,2200.05,2020-10-12,1
+283,SKU-00283,Women Item 283,Fashion,Women,UrbanPeak,1380.88,1955.6,2021-07-26,1
+284,SKU-00284,Skincare Item 284,Beauty,Skincare,DailyBasics,784.01,1193.46,2020-09-22,1
+285,SKU-00285,Snacks Item 285,Grocery,Snacks,CairoSelect,1516.25,2667.43,2024-11-19,1
+286,SKU-00286,Computing Item 286,Electronics,Computing,CairoSelect,2115.19,3618.27,2021-01-17,1
+287,SKU-00287,Small Appliances Item 287,Home & Kitchen,Small Appliances,NovaPlus,1657.23,2868.51,2023-11-01,0
+288,SKU-00288,Men Item 288,Fashion,Men,CairoSelect,1879.03,3117.93,2021-05-04,1
+289,SKU-00289,Fragrance Item 289,Beauty,Fragrance,HomeNest,1586.58,2193.71,2022-06-11,1
+290,SKU-00290,Household Item 290,Grocery,Household,HomeNest,1288.47,2215.86,2023-04-11,1
+291,SKU-00291,Mobile Accessories Item 291,Electronics,Mobile Accessories,HomeNest,1548.92,2499.75,2021-08-30,1
+292,SKU-00292,Cookware Item 292,Home & Kitchen,Cookware,NovaPlus,2198.16,2669.0,2020-05-17,1
+293,SKU-00293,Accessories Item 293,Fashion,Accessories,Orbit,1913.18,3479.94,2021-12-07,1
+294,SKU-00294,Personal Care Item 294,Beauty,Personal Care,NileChoice,838.39,1347.09,2025-01-24,1
+295,SKU-00295,Packaged Food Item 295,Grocery,Packaged Food,DailyBasics,2143.99,3406.56,2020-04-09,1
+296,SKU-00296,Audio Item 296,Electronics,Audio,DailyBasics,1695.97,2136.71,2021-09-08,1
+297,SKU-00297,Home Decor Item 297,Home & Kitchen,Home Decor,NileChoice,880.62,1538.46,2021-04-23,1
+298,SKU-00298,Shoes Item 298,Fashion,Shoes,HomeNest,1324.96,2051.12,2022-10-07,1
+299,SKU-00299,Haircare Item 299,Beauty,Haircare,NileChoice,1632.57,2027.08,2020-09-07,1
+300,SKU-00300,Beverages Item 300,Grocery,Beverages,EverGreen,1587.2,2911.07,2021-11-23,1
+301,SKU-00301,Home Electronics Item 301,Electronics,Home Electronics,CairoSelect,98.11,162.55,2023-01-27,1
+302,SKU-00302,Storage Item 302,Home & Kitchen,Storage,DailyBasics,2060.27,3374.47,2022-07-21,1
+303,SKU-00303,Women Item 303,Fashion,Women,CairoSelect,458.81,835.44,2023-10-18,1
+304,SKU-00304,Skincare Item 304,Beauty,Skincare,EverGreen,67.33,106.47,2020-02-15,1
+305,SKU-00305,Snacks Item 305,Grocery,Snacks,Orbit,1051.99,1639.26,2020-10-17,1
+306,SKU-00306,Computing Item 306,Electronics,Computing,NovaPlus,165.05,277.03,2025-05-05,1
+307,SKU-00307,Small Appliances Item 307,Home & Kitchen,Small Appliances,CairoSelect,1050.98,1831.71,2021-02-01,1
+308,SKU-00308,Men Item 308,Fashion,Men,NileChoice,2110.66,3032.99,2023-10-06,1
+309,SKU-00309,Fragrance Item 309,Beauty,Fragrance,UrbanPeak,1995.24,2565.43,2020-03-18,1
+310,SKU-00310,Household Item 310,Grocery,Household,EverGreen,973.85,1225.24,2022-02-11,0
+311,SKU-00311,Mobile Accessories Item 311,Electronics,Mobile Accessories,NovaPlus,261.39,414.27,2024-11-16,1
+312,SKU-00312,Cookware Item 312,Home & Kitchen,Cookware,DailyBasics,492.13,754.27,2021-08-15,1
+313,SKU-00313,Accessories Item 313,Fashion,Accessories,Orbit,1645.08,2053.17,2025-03-02,1
+314,SKU-00314,Personal Care Item 314,Beauty,Personal Care,DailyBasics,727.44,1110.22,2021-03-16,1
+315,SKU-00315,Packaged Food Item 315,Grocery,Packaged Food,EverGreen,1715.96,2577.35,2022-09-02,1
+316,SKU-00316,Audio Item 316,Electronics,Audio,NovaPlus,1939.16,2536.26,2023-02-26,1
+317,SKU-00317,Home Decor Item 317,Home & Kitchen,Home Decor,CairoSelect,1179.16,1683.79,2025-05-12,1
+318,SKU-00318,Shoes Item 318,Fashion,Shoes,NovaPlus,215.05,323.92,2022-03-01,1
+319,SKU-00319,Haircare Item 319,Beauty,Haircare,CairoSelect,872.42,1407.01,2024-11-25,1
+320,SKU-00320,Beverages Item 320,Grocery,Beverages,NileChoice,2019.69,2757.94,2023-07-15,1
+321,SKU-00321,Home Electronics Item 321,Electronics,Home Electronics,NovaPlus,1218.13,1636.09,2021-11-02,1
+322,SKU-00322,Storage Item 322,Home & Kitchen,Storage,UrbanPeak,682.64,1105.01,2025-03-26,1
+323,SKU-00323,Women Item 323,Fashion,Women,UrbanPeak,520.65,776.28,2022-11-26,1
+324,SKU-00324,Skincare Item 324,Beauty,Skincare,DailyBasics,1001.35,1848.26,2022-10-05,0
+325,SKU-00325,Snacks Item 325,Grocery,Snacks,EverGreen,1381.7,1980.15,2023-07-02,1
+326,SKU-00326,Computing Item 326,Electronics,Computing,CairoSelect,1286.62,2026.25,2024-12-19,1
+327,SKU-00327,Small Appliances Item 327,Home & Kitchen,Small Appliances,NileChoice,354.55,581.63,2025-08-30,1
+328,SKU-00328,Men Item 328,Fashion,Men,Orbit,2011.34,3161.43,2025-08-05,1
+329,SKU-00329,Fragrance Item 329,Beauty,Fragrance,NovaPlus,425.27,722.51,2022-09-11,1
+330,SKU-00330,Household Item 330,Grocery,Household,CairoSelect,683.77,938.74,2025-06-04,1
+331,SKU-00331,Mobile Accessories Item 331,Electronics,Mobile Accessories,DailyBasics,1934.66,2585.18,2024-01-31,1
+332,SKU-00332,Cookware Item 332,Home & Kitchen,Cookware,Orbit,1653.53,2707.01,2022-01-03,0
+333,SKU-00333,Accessories Item 333,Fashion,Accessories,NovaPlus,1447.84,2181.55,2021-12-02,1
+334,SKU-00334,Personal Care Item 334,Beauty,Personal Care,UrbanPeak,871.95,1539.12,2024-10-01,1
+335,SKU-00335,Packaged Food Item 335,Grocery,Packaged Food,NovaPlus,72.13,105.49,2020-02-01,1
+336,SKU-00336,Audio Item 336,Electronics,Audio,CairoSelect,1302.15,2179.26,2022-09-24,1
+337,SKU-00337,Home Decor Item 337,Home & Kitchen,Home Decor,Orbit,1636.12,2011.82,2023-11-13,1
+338,SKU-00338,Shoes Item 338,Fashion,Shoes,Orbit,1505.76,2030.14,2023-08-03,1
+339,SKU-00339,Haircare Item 339,Beauty,Haircare,NileChoice,467.37,777.4,2025-04-04,1
+340,SKU-00340,Beverages Item 340,Grocery,Beverages,DailyBasics,455.56,591.67,2020-05-14,1
+341,SKU-00341,Home Electronics Item 341,Electronics,Home Electronics,UrbanPeak,1042.59,1722.01,2024-11-12,1
+342,SKU-00342,Storage Item 342,Home & Kitchen,Storage,NovaPlus,968.5,1299.61,2023-04-25,1
+343,SKU-00343,Women Item 343,Fashion,Women,EverGreen,165.85,204.26,2021-07-22,1
+344,SKU-00344,Skincare Item 344,Beauty,Skincare,HomeNest,666.61,990.39,2020-05-03,1
+345,SKU-00345,Snacks Item 345,Grocery,Snacks,CairoSelect,1644.49,2542.81,2020-06-15,1
+346,SKU-00346,Computing Item 346,Electronics,Computing,UrbanPeak,1772.2,2712.13,2020-10-04,1
+347,SKU-00347,Small Appliances Item 347,Home & Kitchen,Small Appliances,EverGreen,1324.44,1714.71,2021-08-25,1
+348,SKU-00348,Men Item 348,Fashion,Men,Orbit,851.36,1459.63,2022-04-16,1
+349,SKU-00349,Fragrance Item 349,Beauty,Fragrance,NileChoice,827.85,1051.47,2024-08-18,1
+350,SKU-00350,Household Item 350,Grocery,Household,Orbit,749.75,903.82,2021-11-19,1
+351,SKU-00351,Mobile Accessories Item 351,Electronics,Mobile Accessories,HomeNest,1734.04,3040.44,2023-08-07,0
+352,SKU-00352,Cookware Item 352,Home & Kitchen,Cookware,EverGreen,1225.44,1659.26,2025-04-19,1
+353,SKU-00353,Accessories Item 353,Fashion,Accessories,Orbit,2046.22,3766.39,2024-07-18,1
+354,SKU-00354,Personal Care Item 354,Beauty,Personal Care,NovaPlus,480.94,575.12,2021-05-16,1
+355,SKU-00355,Packaged Food Item 355,Grocery,Packaged Food,EverGreen,500.13,749.5,2024-10-20,1
+356,SKU-00356,Audio Item 356,Electronics,Audio,DailyBasics,1672.49,2231.82,2022-06-07,1
+357,SKU-00357,Home Decor Item 357,Home & Kitchen,Home Decor,UrbanPeak,1142.19,1743.18,2025-08-17,1
+358,SKU-00358,Shoes Item 358,Fashion,Shoes,UrbanPeak,105.3,147.78,2025-07-28,1
+359,SKU-00359,Haircare Item 359,Beauty,Haircare,NovaPlus,789.97,967.24,2020-07-29,1
+360,SKU-00360,Beverages Item 360,Grocery,Beverages,NovaPlus,540.96,638.54,2021-04-24,1
+361,SKU-00361,Home Electronics Item 361,Electronics,Home Electronics,CairoSelect,1432.72,1966.18,2025-07-17,1
+362,SKU-00362,Storage Item 362,Home & Kitchen,Storage,Orbit,155.52,236.03,2024-06-17,1
+363,SKU-00363,Women Item 363,Fashion,Women,Orbit,2043.22,3337.61,2022-01-22,1
+364,SKU-00364,Skincare Item 364,Beauty,Skincare,HomeNest,2001.47,3428.07,2022-04-02,1
+365,SKU-00365,Snacks Item 365,Grocery,Snacks,CairoSelect,914.68,1348.6,2024-05-08,1
+366,SKU-00366,Computing Item 366,Electronics,Computing,EverGreen,174.45,280.11,2024-11-26,1
+367,SKU-00367,Small Appliances Item 367,Home & Kitchen,Small Appliances,NileChoice,1880.64,2306.25,2022-09-11,1
+368,SKU-00368,Men Item 368,Fashion,Men,NovaPlus,196.77,362.59,2022-01-25,1
+369,SKU-00369,Fragrance Item 369,Beauty,Fragrance,HomeNest,754.44,913.19,2023-02-17,1
+370,SKU-00370,Household Item 370,Grocery,Household,NileChoice,1701.65,2412.76,2022-01-01,1
+371,SKU-00371,Mobile Accessories Item 371,Electronics,Mobile Accessories,NileChoice,1173.61,1448.95,2020-10-02,1
+372,SKU-00372,Cookware Item 372,Home & Kitchen,Cookware,HomeNest,834.53,1034.8,2020-01-20,1
+373,SKU-00373,Accessories Item 373,Fashion,Accessories,HomeNest,267.89,440.39,2024-09-04,1
+374,SKU-00374,Personal Care Item 374,Beauty,Personal Care,HomeNest,461.74,846.63,2022-12-01,1
+375,SKU-00375,Packaged Food Item 375,Grocery,Packaged Food,CairoSelect,1197.73,1485.04,2025-01-16,1
+376,SKU-00376,Audio Item 376,Electronics,Audio,NileChoice,386.68,658.2,2020-10-14,1
+377,SKU-00377,Home Decor Item 377,Home & Kitchen,Home Decor,UrbanPeak,1080.19,1990.83,2022-11-13,1
+378,SKU-00378,Shoes Item 378,Fashion,Shoes,NovaPlus,1175.93,1613.08,2023-01-29,1
+379,SKU-00379,Haircare Item 379,Beauty,Haircare,NovaPlus,1336.84,2044.72,2022-02-22,1
+380,SKU-00380,Beverages Item 380,Grocery,Beverages,HomeNest,1163.54,1431.13,2023-11-20,1
+381,SKU-00381,Home Electronics Item 381,Electronics,Home Electronics,UrbanPeak,1672.22,2568.43,2025-02-13,1
+382,SKU-00382,Storage Item 382,Home & Kitchen,Storage,NovaPlus,980.75,1206.05,2022-01-13,1
+383,SKU-00383,Women Item 383,Fashion,Women,EverGreen,142.0,213.13,2025-01-05,1
+384,SKU-00384,Skincare Item 384,Beauty,Skincare,DailyBasics,106.03,165.58,2021-11-27,1
+385,SKU-00385,Snacks Item 385,Grocery,Snacks,CairoSelect,1441.33,2358.09,2023-02-26,1
+386,SKU-00386,Computing Item 386,Electronics,Computing,NileChoice,468.1,771.79,2023-10-02,1
+387,SKU-00387,Small Appliances Item 387,Home & Kitchen,Small Appliances,CairoSelect,1128.79,1488.21,2021-09-03,1
+388,SKU-00388,Men Item 388,Fashion,Men,NileChoice,984.99,1685.95,2023-08-16,1
+389,SKU-00389,Fragrance Item 389,Beauty,Fragrance,DailyBasics,164.63,196.12,2021-03-10,1
+390,SKU-00390,Household Item 390,Grocery,Household,UrbanPeak,1974.76,2361.08,2024-12-30,1
+391,SKU-00391,Mobile Accessories Item 391,Electronics,Mobile Accessories,UrbanPeak,463.3,595.18,2023-03-11,1
+392,SKU-00392,Cookware Item 392,Home & Kitchen,Cookware,HomeNest,1802.87,3322.24,2024-02-14,1
+393,SKU-00393,Accessories Item 393,Fashion,Accessories,HomeNest,1015.1,1508.42,2020-08-30,1
+394,SKU-00394,Personal Care Item 394,Beauty,Personal Care,DailyBasics,1835.74,3195.11,2022-02-18,1
+395,SKU-00395,Packaged Food Item 395,Grocery,Packaged Food,NovaPlus,1140.36,1735.85,2024-11-28,1
+396,SKU-00396,Audio Item 396,Electronics,Audio,NovaPlus,857.36,1525.65,2020-06-13,1
+397,SKU-00397,Home Decor Item 397,Home & Kitchen,Home Decor,DailyBasics,2075.55,2521.19,2021-05-09,1
+398,SKU-00398,Shoes Item 398,Fashion,Shoes,Orbit,1470.43,2361.85,2022-05-09,1
+399,SKU-00399,Haircare Item 399,Beauty,Haircare,UrbanPeak,316.47,461.23,2023-07-28,1
+400,SKU-00400,Beverages Item 400,Grocery,Beverages,UrbanPeak,1492.93,2402.9,2020-11-21,1
+401,SKU-00401,Home Electronics Item 401,Electronics,Home Electronics,UrbanPeak,500.99,829.84,2020-01-28,1
+402,SKU-00402,Storage Item 402,Home & Kitchen,Storage,NovaPlus,435.83,690.7,2025-08-05,0
+403,SKU-00403,Women Item 403,Fashion,Women,Orbit,534.36,963.27,2022-12-13,0
+404,SKU-00404,Skincare Item 404,Beauty,Skincare,NovaPlus,1990.34,2650.16,2021-03-17,1
+405,SKU-00405,Snacks Item 405,Grocery,Snacks,Orbit,991.51,1189.13,2025-04-10,1
+406,SKU-00406,Computing Item 406,Electronics,Computing,Orbit,421.98,563.47,2020-12-18,1
+407,SKU-00407,Small Appliances Item 407,Home & Kitchen,Small Appliances,NileChoice,1470.87,2347.66,2020-05-09,1
+408,SKU-00408,Men Item 408,Fashion,Men,UrbanPeak,1605.48,2433.82,2023-10-28,1
+409,SKU-00409,Fragrance Item 409,Beauty,Fragrance,DailyBasics,70.67,129.69,2024-11-02,1
+410,SKU-00410,Household Item 410,Grocery,Household,HomeNest,1837.98,2724.41,2021-06-18,0
+411,SKU-00411,Mobile Accessories Item 411,Electronics,Mobile Accessories,EverGreen,1964.51,2535.3,2023-02-04,1
+412,SKU-00412,Cookware Item 412,Home & Kitchen,Cookware,DailyBasics,1557.7,1974.04,2020-12-05,1
+413,SKU-00413,Accessories Item 413,Fashion,Accessories,DailyBasics,449.71,659.26,2023-02-13,1
+414,SKU-00414,Personal Care Item 414,Beauty,Personal Care,DailyBasics,1205.57,1831.1,2020-01-03,1
+415,SKU-00415,Packaged Food Item 415,Grocery,Packaged Food,DailyBasics,2163.16,3564.14,2024-03-12,1
+416,SKU-00416,Audio Item 416,Electronics,Audio,CairoSelect,1874.67,2563.89,2020-08-21,1
+417,SKU-00417,Home Decor Item 417,Home & Kitchen,Home Decor,Orbit,1108.44,1588.48,2021-07-11,1
+418,SKU-00418,Shoes Item 418,Fashion,Shoes,NileChoice,1790.83,2197.92,2023-03-24,1
+419,SKU-00419,Haircare Item 419,Beauty,Haircare,UrbanPeak,2087.5,3651.07,2024-12-22,1
+420,SKU-00420,Beverages Item 420,Grocery,Beverages,Orbit,1597.62,2592.19,2022-05-11,1
+421,SKU-00421,Home Electronics Item 421,Electronics,Home Electronics,HomeNest,1826.45,2932.82,2025-03-02,1
+422,SKU-00422,Storage Item 422,Home & Kitchen,Storage,HomeNest,207.45,259.36,2020-02-23,1
+423,SKU-00423,Women Item 423,Fashion,Women,EverGreen,1103.72,1801.86,2023-10-18,1
+424,SKU-00424,Skincare Item 424,Beauty,Skincare,NovaPlus,311.96,460.96,2020-03-22,1
+425,SKU-00425,Snacks Item 425,Grocery,Snacks,NileChoice,1580.88,2409.33,2022-09-07,1
+426,SKU-00426,Computing Item 426,Electronics,Computing,Orbit,1025.52,1664.04,2021-09-16,1
+427,SKU-00427,Small Appliances Item 427,Home & Kitchen,Small Appliances,HomeNest,634.55,942.86,2024-01-18,1
+428,SKU-00428,Men Item 428,Fashion,Men,DailyBasics,213.15,346.17,2021-07-30,1
+429,SKU-00429,Fragrance Item 429,Beauty,Fragrance,CairoSelect,295.33,535.35,2025-01-12,0
+430,SKU-00430,Household Item 430,Grocery,Household,EverGreen,114.99,145.83,2024-12-11,1
+431,SKU-00431,Mobile Accessories Item 431,Electronics,Mobile Accessories,UrbanPeak,1159.78,1444.26,2024-12-22,1
+432,SKU-00432,Cookware Item 432,Home & Kitchen,Cookware,EverGreen,1443.85,1818.13,2024-03-25,1
+433,SKU-00433,Accessories Item 433,Fashion,Accessories,NovaPlus,1006.65,1678.28,2024-09-14,1
+434,SKU-00434,Personal Care Item 434,Beauty,Personal Care,Orbit,1565.49,2660.37,2024-11-14,1
+435,SKU-00435,Packaged Food Item 435,Grocery,Packaged Food,CairoSelect,1590.83,2779.56,2020-02-12,1
+436,SKU-00436,Audio Item 436,Electronics,Audio,NovaPlus,74.88,119.8,2020-11-18,1
+437,SKU-00437,Home Decor Item 437,Home & Kitchen,Home Decor,UrbanPeak,1014.33,1506.33,2024-11-15,1
+438,SKU-00438,Shoes Item 438,Fashion,Shoes,Orbit,200.53,241.96,2024-01-09,1
+439,SKU-00439,Haircare Item 439,Beauty,Haircare,UrbanPeak,1024.29,1407.06,2022-01-23,1
+440,SKU-00440,Beverages Item 440,Grocery,Beverages,NileChoice,873.8,1080.21,2020-09-04,1
+441,SKU-00441,Home Electronics Item 441,Electronics,Home Electronics,NileChoice,1487.52,2647.4,2023-10-26,1
+442,SKU-00442,Storage Item 442,Home & Kitchen,Storage,CairoSelect,959.53,1656.0,2022-06-14,1
+443,SKU-00443,Women Item 443,Fashion,Women,HomeNest,817.67,1325.65,2022-09-21,1
+444,SKU-00444,Skincare Item 444,Beauty,Skincare,CairoSelect,1472.51,2334.03,2024-09-15,1
+445,SKU-00445,Snacks Item 445,Grocery,Snacks,DailyBasics,107.08,182.25,2020-09-26,1
+446,SKU-00446,Computing Item 446,Electronics,Computing,EverGreen,1339.12,2156.02,2023-05-27,1
+447,SKU-00447,Small Appliances Item 447,Home & Kitchen,Small Appliances,CairoSelect,349.32,493.91,2020-09-05,1
+448,SKU-00448,Men Item 448,Fashion,Men,EverGreen,2186.88,3085.53,2025-06-02,1
+449,SKU-00449,Fragrance Item 449,Beauty,Fragrance,NovaPlus,522.2,885.05,2023-12-21,1
+450,SKU-00450,Household Item 450,Grocery,Household,HomeNest,1159.01,1554.8,2022-06-05,1
+451,SKU-00451,Mobile Accessories Item 451,Electronics,Mobile Accessories,HomeNest,1517.35,2024.31,2023-12-19,1
+452,SKU-00452,Cookware Item 452,Home & Kitchen,Cookware,EverGreen,2002.34,2961.24,2020-03-20,1
+453,SKU-00453,Accessories Item 453,Fashion,Accessories,Orbit,107.06,147.46,2022-01-10,1
+454,SKU-00454,Personal Care Item 454,Beauty,Personal Care,Orbit,949.15,1347.73,2020-03-23,1
+455,SKU-00455,Packaged Food Item 455,Grocery,Packaged Food,NovaPlus,1650.09,2372.56,2023-08-14,1
+456,SKU-00456,Audio Item 456,Electronics,Audio,NileChoice,1710.22,2603.05,2020-08-05,0
+457,SKU-00457,Home Decor Item 457,Home & Kitchen,Home Decor,DailyBasics,126.87,171.16,2022-12-20,1
+458,SKU-00458,Shoes Item 458,Fashion,Shoes,CairoSelect,1521.8,2180.49,2023-04-05,1
+459,SKU-00459,Haircare Item 459,Beauty,Haircare,Orbit,1124.04,2030.1,2024-11-23,1
+460,SKU-00460,Beverages Item 460,Grocery,Beverages,Orbit,491.83,721.2,2025-06-25,1
+461,SKU-00461,Home Electronics Item 461,Electronics,Home Electronics,HomeNest,1655.4,2655.72,2021-04-23,1
+462,SKU-00462,Storage Item 462,Home & Kitchen,Storage,Orbit,2121.97,3619.45,2020-10-19,1
+463,SKU-00463,Women Item 463,Fashion,Women,DailyBasics,340.77,492.17,2022-01-10,1
+464,SKU-00464,Skincare Item 464,Beauty,Skincare,NovaPlus,2065.51,2588.61,2022-09-09,1
+465,SKU-00465,Snacks Item 465,Grocery,Snacks,NileChoice,1503.81,2041.23,2023-05-18,1
+466,SKU-00466,Computing Item 466,Electronics,Computing,Orbit,701.69,1130.83,2020-09-24,1
+467,SKU-00467,Small Appliances Item 467,Home & Kitchen,Small Appliances,EverGreen,2063.62,2638.17,2023-05-08,1
+468,SKU-00468,Men Item 468,Fashion,Men,NovaPlus,1434.31,1762.07,2022-07-27,1
+469,SKU-00469,Fragrance Item 469,Beauty,Fragrance,HomeNest,2115.11,3194.57,2023-03-19,1
+470,SKU-00470,Household Item 470,Grocery,Household,NileChoice,946.19,1266.11,2021-11-02,0
+471,SKU-00471,Mobile Accessories Item 471,Electronics,Mobile Accessories,HomeNest,1997.48,3134.15,2020-09-14,1
+472,SKU-00472,Cookware Item 472,Home & Kitchen,Cookware,HomeNest,520.36,733.25,2022-04-30,1
+473,SKU-00473,Accessories Item 473,Fashion,Accessories,HomeNest,1656.33,2087.27,2025-04-15,1
+474,SKU-00474,Personal Care Item 474,Beauty,Personal Care,UrbanPeak,1308.08,2322.25,2022-02-13,1
+475,SKU-00475,Packaged Food Item 475,Grocery,Packaged Food,UrbanPeak,1243.4,1917.13,2025-03-09,1
+476,SKU-00476,Audio Item 476,Electronics,Audio,UrbanPeak,2060.81,2907.9,2022-07-12,1
+477,SKU-00477,Home Decor Item 477,Home & Kitchen,Home Decor,Orbit,1861.8,3237.96,2024-02-29,1
+478,SKU-00478,Shoes Item 478,Fashion,Shoes,UrbanPeak,1691.82,2742.19,2021-11-25,1
+479,SKU-00479,Haircare Item 479,Beauty,Haircare,UrbanPeak,1841.98,2405.87,2023-05-04,1
+480,SKU-00480,Beverages Item 480,Grocery,Beverages,NovaPlus,1094.36,2020.07,2025-06-23,1
+481,SKU-00481,Home Electronics Item 481,Electronics,Home Electronics,HomeNest,478.28,652.38,2025-02-04,1
+482,SKU-00482,Storage Item 482,Home & Kitchen,Storage,Orbit,567.68,795.82,2023-11-27,1
+483,SKU-00483,Women Item 483,Fashion,Women,Orbit,2093.22,2959.2,2020-05-31,1
+484,SKU-00484,Skincare Item 484,Beauty,Skincare,NileChoice,1898.76,3166.71,2024-12-01,0
+485,SKU-00485,Snacks Item 485,Grocery,Snacks,Orbit,1828.06,2574.1,2020-06-06,1
+486,SKU-00486,Computing Item 486,Electronics,Computing,DailyBasics,1200.23,2052.76,2021-09-13,1
+487,SKU-00487,Small Appliances Item 487,Home & Kitchen,Small Appliances,HomeNest,1313.25,1707.36,2025-07-03,1
+488,SKU-00488,Men Item 488,Fashion,Men,DailyBasics,1408.93,2037.82,2022-07-25,1
+489,SKU-00489,Fragrance Item 489,Beauty,Fragrance,DailyBasics,37.21,58.78,2025-09-03,1
+490,SKU-00490,Household Item 490,Grocery,Household,EverGreen,1642.32,2895.73,2021-10-29,1
+491,SKU-00491,Mobile Accessories Item 491,Electronics,Mobile Accessories,UrbanPeak,245.89,295.56,2023-09-06,1
+492,SKU-00492,Cookware Item 492,Home & Kitchen,Cookware,NileChoice,1912.37,2602.2,2023-01-13,1
+493,SKU-00493,Accessories Item 493,Fashion,Accessories,CairoSelect,1550.62,2848.09,2020-08-20,1
+494,SKU-00494,Personal Care Item 494,Beauty,Personal Care,DailyBasics,1510.49,2576.73,2020-07-09,1
+495,SKU-00495,Packaged Food Item 495,Grocery,Packaged Food,UrbanPeak,2013.5,3472.27,2024-02-27,1
+496,SKU-00496,Audio Item 496,Electronics,Audio,HomeNest,1198.47,2064.02,2020-04-12,0
+497,SKU-00497,Home Decor Item 497,Home & Kitchen,Home Decor,HomeNest,631.86,1157.38,2021-06-22,1
+498,SKU-00498,Shoes Item 498,Fashion,Shoes,HomeNest,1458.04,1896.89,2023-02-01,1
+499,SKU-00499,Haircare Item 499,Beauty,Haircare,HomeNest,400.48,710.55,2020-04-02,1
+500,SKU-00500,Beverages Item 500,Grocery,Beverages,UrbanPeak,1217.15,1711.46,2024-02-12,0

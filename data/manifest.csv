@@ -1,0 +1,7 @@
+﻿Dataset,Rows,Grain
+dim_branch.csv,15,One row per retail branch
+dim_product.csv,500,One row per product
+dim_customer.csv,8000,One row per customer
+dim_date.csv,1096,One row per calendar date
+fact_sales.csv,99606,One row per order line
+fact_inventory_monthly.csv,270000,One row per branch-product-month

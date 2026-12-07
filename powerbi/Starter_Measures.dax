@@ -1,0 +1,78 @@
+// BIAS Retail 360 | DAX measures
+// Suggested table names: FactSales, FactInventoryMonthly, DimDate, DimBranch, DimProduct, DimCustomer.
+// Relationships: 1:* from each dimension to its related fact. Single-direction filtering.
+// Mark DimDate as the model's Date Table using DimDate[FullDate].
+
+Total Gross Sales = SUM(FactSales[GrossSales])
+
+Total Discounts = SUM(FactSales[DiscountAmount])
+
+Discount Rate % = DIVIDE([Total Discounts], [Total Gross Sales], 0)
+
+Net Sales = SUM(FactSales[NetSales])
+
+Total COGS = SUM(FactSales[COGS])
+
+Gross Profit = SUM(FactSales[GrossProfit])
+
+Gross Margin % = DIVIDE([Gross Profit], [Net Sales], 0)
+
+Orders = DISTINCTCOUNT(FactSales[OrderID])
+
+Units Sold = SUM(FactSales[Quantity])
+
+Average Order Value = DIVIDE([Net Sales], [Orders], 0)
+
+Active Customers = DISTINCTCOUNT(FactSales[CustomerKey])
+
+Sales per Customer = DIVIDE([Net Sales], [Active Customers], 0)
+
+Sales YTD = TOTALYTD([Net Sales], DimDate[FullDate])
+
+Sales Previous Year =
+CALCULATE([Net Sales], SAMEPERIODLASTYEAR(DimDate[FullDate]))
+
+Sales YoY % =
+DIVIDE([Net Sales] - [Sales Previous Year], [Sales Previous Year], 0)
+
+// Latest global snapshot date, respecting branch/product filters but not a selected date slicer.
+Latest Inventory Snapshot Key =
+CALCULATE(MAX(FactInventoryMonthly[SnapshotDateKey]), REMOVEFILTERS(DimDate))
+
+Current Stock Units =
+VAR LatestKey = [Latest Inventory Snapshot Key]
+RETURN
+CALCULATE(
+    SUM(FactInventoryMonthly[ClosingStock]),
+    REMOVEFILTERS(DimDate),
+    FactInventoryMonthly[SnapshotDateKey] = LatestKey
+)
+
+Current Stock Value =
+VAR LatestKey = [Latest Inventory Snapshot Key]
+RETURN
+CALCULATE(
+    SUM(FactInventoryMonthly[StockValue]),
+    REMOVEFILTERS(DimDate),
+    FactInventoryMonthly[SnapshotDateKey] = LatestKey
+)
+
+Low Stock SKU-Branch Combinations =
+VAR LatestKey = [Latest Inventory Snapshot Key]
+RETURN
+CALCULATE(
+    COUNTROWS(FactInventoryMonthly),
+    REMOVEFILTERS(DimDate),
+    FactInventoryMonthly[SnapshotDateKey] = LatestKey,
+    FactInventoryMonthly[StockStatus] = "LOW_STOCK"
+)
+
+Out of Stock SKU-Branch Combinations =
+VAR LatestKey = [Latest Inventory Snapshot Key]
+RETURN
+CALCULATE(
+    COUNTROWS(FactInventoryMonthly),
+    REMOVEFILTERS(DimDate),
+    FactInventoryMonthly[SnapshotDateKey] = LatestKey,
+    FactInventoryMonthly[StockStatus] = "OUT_OF_STOCK"
+)

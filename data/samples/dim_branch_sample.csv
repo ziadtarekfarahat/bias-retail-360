@@ -1,0 +1,16 @@
+﻿BranchKey,BranchCode,BranchName,City,Region,OpeningDate,StoreType
+1,BR001,Nasr City Main,Cairo,Greater Cairo,2017-04-06,Flagship
+2,BR002,Maadi Branch,Cairo,Greater Cairo,2017-07-10,Standard
+3,BR003,Heliopolis Branch,Cairo,Greater Cairo,2017-10-13,Mall
+4,BR004,Dokki Branch,Giza,Greater Cairo,2018-01-16,Standard
+5,BR005,6th October Branch,Giza,Greater Cairo,2018-04-21,Mall
+6,BR006,Alexandria Central,Alexandria,Alexandria,2018-07-25,Flagship
+7,BR007,Smouha Branch,Alexandria,Alexandria,2018-10-28,Mall
+8,BR008,Tanta Branch,Tanta,Delta,2019-01-31,Standard
+9,BR009,Mansoura Branch,Mansoura,Delta,2019-05-06,Standard
+10,BR010,Zagazig Branch,Zagazig,Delta,2019-08-09,Standard
+11,BR011,Ismailia Branch,Ismailia,Canal,2019-11-12,Standard
+12,BR012,Port Said Branch,Port Said,Canal,2020-02-15,Standard
+13,BR013,Suez Branch,Suez,Canal,2020-05-20,Standard
+14,BR014,Assiut Branch,Assiut,Upper Egypt,2020-08-23,Standard
+15,BR015,Luxor Branch,Luxor,Upper Egypt,2020-11-26,Standard

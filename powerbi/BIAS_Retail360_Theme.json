@@ -1,0 +1,7 @@
+{
+  "name": "BIAS Retail 360",
+  "dataColors": ["#16324F", "#1F7A8C", "#BFDBF7", "#F4A261", "#2A9D8F", "#E76F51", "#6C757D", "#8E7DBE"],
+  "background": "#FFFFFF",
+  "foreground": "#16324F",
+  "tableAccent": "#1F7A8C"
+}

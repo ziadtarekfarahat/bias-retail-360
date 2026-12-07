@@ -1,0 +1,55 @@
+// BIAS Retail 360 | Customer Intelligence 2.0
+// Import data/customer_rfm_snapshot.csv as a table named Customer_RFM.
+// Static snapshot as of 2025-12-31; not a live churn model.
+
+Purchasing Customers =
+COUNTROWS ( Customer_RFM )
+
+Repeat Customers =
+CALCULATE (
+    COUNTROWS ( Customer_RFM ),
+    Customer_RFM[RepeatBuyer_Flag] = "Yes"
+)
+
+Repeat Purchase Rate =
+DIVIDE ( [Repeat Customers], [Purchasing Customers] )
+
+90D Inactivity Flags =
+CALCULATE (
+    COUNTROWS ( Customer_RFM ),
+    Customer_RFM[Inactive90D_Flag] = "Yes"
+)
+
+90D Inactivity Share =
+DIVIDE ( [90D Inactivity Flags], [Purchasing Customers] )
+
+Historical Customer Net Sales =
+SUM ( Customer_RFM[MonetaryNetSales_EGP] )
+
+Historical Customer Gross Profit =
+SUM ( Customer_RFM[HistoricalGrossProfit_EGP] )
+
+Average Historical Net Sales per Customer =
+AVERAGE ( Customer_RFM[MonetaryNetSales_EGP] )
+
+Average Orders per Customer =
+AVERAGE ( Customer_RFM[FrequencyOrders] )
+
+Average Recency Days =
+AVERAGE ( Customer_RFM[RecencyDays] )
+
+Champions =
+CALCULATE (
+    COUNTROWS ( Customer_RFM ),
+    Customer_RFM[RFMSegment] = "Champions"
+)
+
+Hibernating Customers =
+CALCULATE (
+    COUNTROWS ( Customer_RFM ),
+    Customer_RFM[RFMSegment] = "Hibernating"
+)
+
+// Historical GP/customer is a historical contribution proxy, not predictive CLV.
+Historical Gross Profit per Customer =
+DIVIDE ( [Historical Customer Gross Profit], [Purchasing Customers] )

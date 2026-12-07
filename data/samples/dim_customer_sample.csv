@@ -1,0 +1,1001 @@
+﻿CustomerKey,CustomerID,CustomerName,City,CustomerSegment,AcquisitionChannel,SignupDate
+1,CUS-000001,Amr Adel,Cairo,Consumer,In-Store,2024-03-14
+2,CUS-000002,Amr Fathy,Assiut,Consumer,Organic Search,2021-06-03
+3,CUS-000003,Nour Adel,Tanta,Small Business,Social Media,2024-04-26
+4,CUS-000004,Ziad Nabil,Alexandria,Small Business,Paid Ads,2022-10-15
+5,CUS-000005,Ziad Fathy,Assiut,Consumer,Paid Ads,2021-12-26
+6,CUS-000006,Ziad Fathy,Ismailia,Corporate,Paid Ads,2024-03-05
+7,CUS-000007,Adam Ibrahim,Assiut,Small Business,In-Store,2023-01-06
+8,CUS-000008,Omar Tarek,Zagazig,Wholesale,Email,2021-07-31
+9,CUS-000009,Amr Ibrahim,Zagazig,Consumer,Social Media,2022-08-29
+10,CUS-000010,Salma Fathy,Alexandria,Consumer,Organic Search,2023-08-23
+11,CUS-000011,Nour Sayed,Ismailia,Consumer,Paid Ads,2021-12-09
+12,CUS-000012,Ziad Farouk,Ismailia,Wholesale,Social Media,2024-04-25
+13,CUS-000013,Youssef Ibrahim,Ismailia,Small Business,Organic Search,2023-11-28
+14,CUS-000014,Farah Ibrahim,Port Said,Consumer,Social Media,2025-10-01
+15,CUS-000015,Ziad Farouk,Zagazig,Small Business,Referral,2021-11-06
+16,CUS-000016,Youssef Fathy,Alexandria,Wholesale,Organic Search,2025-04-17
+17,CUS-000017,Amr Tarek,Zagazig,Corporate,Referral,2025-08-24
+18,CUS-000018,Youssef Ibrahim,Luxor,Small Business,Email,2022-06-21
+19,CUS-000019,Amr Nabil,Suez,Consumer,Email,2022-08-01
+20,CUS-000020,Laila Ibrahim,Suez,Consumer,Paid Ads,2023-03-01
+21,CUS-000021,Amr Tarek,Alexandria,Consumer,Referral,2023-01-03
+22,CUS-000022,Karim Tarek,Assiut,Consumer,Organic Search,2021-04-16
+23,CUS-000023,Farah Farouk,Tanta,Consumer,Referral,2024-03-20
+24,CUS-000024,Laila Khaled,Luxor,Small Business,Email,2021-08-15
+25,CUS-000025,Adam Hassan,Assiut,Corporate,Referral,2021-05-06
+26,CUS-000026,Mariam Fathy,Tanta,Consumer,In-Store,2025-04-12
+27,CUS-000027,Hana Hassan,Cairo,Consumer,Paid Ads,2024-04-15
+28,CUS-000028,Amr Fathy,Port Said,Small Business,Referral,2021-08-11
+29,CUS-000029,Ali Khaled,Giza,Consumer,Social Media,2022-06-24
+30,CUS-000030,Ziad Sayed,Zagazig,Consumer,Email,2024-10-03
+31,CUS-000031,Adam Tarek,Port Said,Corporate,Paid Ads,2024-05-02
+32,CUS-000032,Laila Tarek,Zagazig,Consumer,Referral,2024-06-26
+33,CUS-000033,Salma Farouk,Assiut,Consumer,Referral,2024-01-16
+34,CUS-000034,Adam Sayed,Luxor,Corporate,Referral,2022-12-21
+35,CUS-000035,Mariam Hassan,Assiut,Consumer,Referral,2024-04-26
+36,CUS-000036,Ali Mostafa,Suez,Consumer,Paid Ads,2025-01-16
+37,CUS-000037,Nour Sayed,Assiut,Consumer,Organic Search,2022-06-19
+38,CUS-000038,Adam Sayed,Suez,Wholesale,In-Store,2022-08-23
+39,CUS-000039,Youssef Nabil,Assiut,Consumer,Email,2025-09-08
+40,CUS-000040,Hana Adel,Luxor,Corporate,Organic Search,2021-09-04
+41,CUS-000041,Omar Farouk,Tanta,Consumer,Paid Ads,2021-03-05
+42,CUS-000042,Jana Khaled,Zagazig,Small Business,Email,2025-10-13
+43,CUS-000043,Youssef Ibrahim,Port Said,Consumer,Social Media,2022-04-28
+44,CUS-000044,Malek Sayed,Suez,Consumer,Paid Ads,2021-04-19
+45,CUS-000045,Youssef Hassan,Zagazig,Consumer,Social Media,2025-08-08
+46,CUS-000046,Amr Samir,Assiut,Consumer,Organic Search,2022-07-20
+47,CUS-000047,Adam Adel,Cairo,Consumer,Email,2025-09-28
+48,CUS-000048,Jana Mostafa,Zagazig,Consumer,Organic Search,2023-12-08
+49,CUS-000049,Nour Farouk,Assiut,Consumer,Paid Ads,2023-07-15
+50,CUS-000050,Salma Fathy,Port Said,Consumer,Social Media,2025-09-19
+51,CUS-000051,Adam Khaled,Port Said,Small Business,Organic Search,2022-11-16
+52,CUS-000052,Adam Farouk,Assiut,Consumer,Social Media,2025-11-07
+53,CUS-000053,Amr Fathy,Mansoura,Wholesale,Referral,2021-10-11
+54,CUS-000054,Jana Tarek,Assiut,Consumer,In-Store,2021-04-29
+55,CUS-000055,Omar Mostafa,Giza,Consumer,Social Media,2021-01-30
+56,CUS-000056,Ziad Mahmoud,Port Said,Consumer,Referral,2022-10-04
+57,CUS-000057,Nour Ibrahim,Suez,Consumer,In-Store,2021-02-26
+58,CUS-000058,Ali Adel,Alexandria,Consumer,In-Store,2023-04-09
+59,CUS-000059,Mariam Fathy,Port Said,Consumer,Referral,2024-08-07
+60,CUS-000060,Mariam Samir,Mansoura,Corporate,Paid Ads,2021-01-06
+61,CUS-000061,Ziad Samir,Alexandria,Consumer,Paid Ads,2025-10-20
+62,CUS-000062,Omar Ibrahim,Port Said,Consumer,Email,2021-12-28
+63,CUS-000063,Karim Khaled,Mansoura,Consumer,Organic Search,2022-05-18
+64,CUS-000064,Salma Nabil,Tanta,Consumer,In-Store,2025-06-28
+65,CUS-000065,Farah Khaled,Giza,Consumer,Paid Ads,2021-10-09
+66,CUS-000066,Omar Khaled,Mansoura,Consumer,Social Media,2023-03-15
+67,CUS-000067,Amr Fathy,Alexandria,Corporate,Social Media,2024-11-22
+68,CUS-000068,Mariam Samir,Zagazig,Small Business,Referral,2023-01-12
+69,CUS-000069,Mariam Mostafa,Cairo,Consumer,In-Store,2025-06-30
+70,CUS-000070,Amr Sayed,Mansoura,Corporate,Email,2022-02-06
+71,CUS-000071,Laila Mahmoud,Cairo,Wholesale,Social Media,2025-08-12
+72,CUS-000072,Laila Samir,Mansoura,Small Business,Social Media,2023-09-22
+73,CUS-000073,Hana Samir,Assiut,Consumer,Email,2024-11-03
+74,CUS-000074,Amr Tarek,Alexandria,Consumer,Paid Ads,2022-07-25
+75,CUS-000075,Omar Farouk,Giza,Small Business,Organic Search,2023-01-14
+76,CUS-000076,Amr Hassan,Suez,Consumer,Email,2024-07-13
+77,CUS-000077,Nour Fathy,Port Said,Wholesale,Referral,2021-04-07
+78,CUS-000078,Mariam Farouk,Luxor,Consumer,In-Store,2024-12-21
+79,CUS-000079,Ali Samir,Port Said,Small Business,In-Store,2024-12-25
+80,CUS-000080,Karim Tarek,Assiut,Corporate,Email,2023-12-05
+81,CUS-000081,Jana Hassan,Ismailia,Small Business,Organic Search,2022-03-16
+82,CUS-000082,Ali Samir,Giza,Small Business,Organic Search,2025-06-25
+83,CUS-000083,Mariam Tarek,Tanta,Consumer,Organic Search,2021-11-26
+84,CUS-000084,Youssef Khaled,Giza,Small Business,Social Media,2021-03-03
+85,CUS-000085,Youssef Adel,Ismailia,Consumer,Social Media,2024-10-30
+86,CUS-000086,Malek Ibrahim,Luxor,Consumer,Referral,2023-07-07
+87,CUS-000087,Farah Adel,Luxor,Small Business,Organic Search,2024-03-01
+88,CUS-000088,Laila Tarek,Cairo,Small Business,Social Media,2023-01-06
+89,CUS-000089,Karim Nabil,Luxor,Small Business,Organic Search,2025-09-10
+90,CUS-000090,Nour Fathy,Cairo,Consumer,Referral,2023-04-05
+91,CUS-000091,Malek Ibrahim,Assiut,Consumer,Email,2025-05-08
+92,CUS-000092,Ali Nabil,Suez,Small Business,Paid Ads,2024-01-13
+93,CUS-000093,Ziad Sayed,Suez,Wholesale,Referral,2025-04-11
+94,CUS-000094,Youssef Nabil,Ismailia,Small Business,In-Store,2024-01-07
+95,CUS-000095,Ziad Farouk,Ismailia,Consumer,Referral,2023-06-05
+96,CUS-000096,Malek Mahmoud,Assiut,Wholesale,In-Store,2022-12-05
+97,CUS-000097,Karim Mahmoud,Tanta,Consumer,Organic Search,2021-07-31
+98,CUS-000098,Malek Fathy,Zagazig,Consumer,Paid Ads,2023-07-31
+99,CUS-000099,Farah Mostafa,Mansoura,Consumer,In-Store,2023-06-03
+100,CUS-000100,Ali Adel,Zagazig,Consumer,Referral,2021-10-25
+101,CUS-000101,Nour Ibrahim,Tanta,Consumer,Paid Ads,2024-01-21
+102,CUS-000102,Laila Adel,Ismailia,Consumer,Paid Ads,2022-08-11
+103,CUS-000103,Omar Nabil,Assiut,Consumer,Email,2025-12-08
+104,CUS-000104,Jana Ibrahim,Ismailia,Consumer,In-Store,2025-02-11
+105,CUS-000105,Farah Adel,Assiut,Wholesale,In-Store,2025-03-11
+106,CUS-000106,Ziad Sayed,Ismailia,Small Business,Paid Ads,2025-03-21
+107,CUS-000107,Jana Adel,Zagazig,Consumer,In-Store,2024-03-28
+108,CUS-000108,Adam Samir,Cairo,Wholesale,Social Media,2023-04-03
+109,CUS-000109,Hana Mahmoud,Zagazig,Consumer,Social Media,2021-04-12
+110,CUS-000110,Laila Fathy,Giza,Consumer,Organic Search,2022-06-02
+111,CUS-000111,Jana Fathy,Port Said,Consumer,Email,2021-03-08
+112,CUS-000112,Malek Nabil,Alexandria,Consumer,Paid Ads,2023-11-15
+113,CUS-000113,Jana Samir,Assiut,Consumer,Social Media,2022-09-05
+114,CUS-000114,Ziad Farouk,Mansoura,Small Business,Email,2023-04-21
+115,CUS-000115,Hana Ibrahim,Cairo,Consumer,Paid Ads,2023-01-07
+116,CUS-000116,Hana Hassan,Alexandria,Consumer,Social Media,2024-03-06
+117,CUS-000117,Hana Fathy,Alexandria,Consumer,Referral,2021-03-14
+118,CUS-000118,Salma Khaled,Zagazig,Consumer,Social Media,2025-05-26
+119,CUS-000119,Adam Hassan,Mansoura,Small Business,Paid Ads,2025-11-12
+120,CUS-000120,Youssef Ibrahim,Suez,Consumer,Organic Search,2025-04-14
+121,CUS-000121,Salma Tarek,Tanta,Small Business,Email,2021-11-02
+122,CUS-000122,Amr Tarek,Ismailia,Consumer,Referral,2023-10-28
+123,CUS-000123,Ziad Mostafa,Mansoura,Small Business,Referral,2022-06-29
+124,CUS-000124,Nour Mahmoud,Port Said,Consumer,In-Store,2024-10-27
+125,CUS-000125,Youssef Khaled,Giza,Consumer,Paid Ads,2023-12-25
+126,CUS-000126,Salma Sayed,Alexandria,Consumer,Paid Ads,2023-04-07
+127,CUS-000127,Malek Ibrahim,Zagazig,Consumer,Organic Search,2024-03-24
+128,CUS-000128,Hana Mahmoud,Assiut,Small Business,Email,2021-05-17
+129,CUS-000129,Salma Samir,Zagazig,Wholesale,In-Store,2024-06-20
+130,CUS-000130,Laila Farouk,Luxor,Consumer,Referral,2021-01-20
+131,CUS-000131,Youssef Samir,Luxor,Consumer,Organic Search,2024-02-09
+132,CUS-000132,Farah Nabil,Tanta,Consumer,Social Media,2025-02-17
+133,CUS-000133,Jana Farouk,Alexandria,Wholesale,Social Media,2025-10-21
+134,CUS-000134,Amr Mahmoud,Alexandria,Consumer,Organic Search,2022-09-23
+135,CUS-000135,Hana Ibrahim,Zagazig,Consumer,Paid Ads,2023-11-10
+136,CUS-000136,Ziad Samir,Tanta,Wholesale,In-Store,2024-01-25
+137,CUS-000137,Farah Mostafa,Zagazig,Consumer,Paid Ads,2021-01-23
+138,CUS-000138,Omar Hassan,Suez,Consumer,Social Media,2022-08-11
+139,CUS-000139,Adam Adel,Alexandria,Consumer,Referral,2025-03-29
+140,CUS-000140,Omar Fathy,Assiut,Consumer,Referral,2021-07-07
+141,CUS-000141,Laila Samir,Alexandria,Consumer,Paid Ads,2022-08-24
+142,CUS-000142,Karim Khaled,Tanta,Consumer,Social Media,2022-01-01
+143,CUS-000143,Salma Khaled,Assiut,Small Business,In-Store,2024-01-05
+144,CUS-000144,Karim Farouk,Alexandria,Consumer,Organic Search,2022-07-16
+145,CUS-000145,Omar Khaled,Tanta,Wholesale,Organic Search,2024-03-02
+146,CUS-000146,Hana Mahmoud,Suez,Consumer,Social Media,2025-03-30
+147,CUS-000147,Ali Hassan,Assiut,Consumer,Paid Ads,2021-09-08
+148,CUS-000148,Hana Adel,Alexandria,Wholesale,Organic Search,2023-07-07
+149,CUS-000149,Youssef Adel,Mansoura,Wholesale,In-Store,2021-10-04
+150,CUS-000150,Karim Khaled,Tanta,Consumer,Organic Search,2025-02-14
+151,CUS-000151,Karim Adel,Luxor,Wholesale,Referral,2024-11-07
+152,CUS-000152,Farah Fathy,Alexandria,Consumer,Paid Ads,2024-08-30
+153,CUS-000153,Laila Mostafa,Alexandria,Consumer,Social Media,2024-05-21
+154,CUS-000154,Jana Tarek,Suez,Consumer,Social Media,2023-12-30
+155,CUS-000155,Hana Mahmoud,Mansoura,Consumer,In-Store,2021-10-03
+156,CUS-000156,Amr Farouk,Mansoura,Consumer,Email,2024-09-29
+157,CUS-000157,Youssef Mostafa,Luxor,Consumer,Organic Search,2022-11-01
+158,CUS-000158,Malek Mahmoud,Tanta,Small Business,Paid Ads,2023-06-20
+159,CUS-000159,Youssef Farouk,Port Said,Wholesale,In-Store,2025-09-29
+160,CUS-000160,Jana Tarek,Cairo,Consumer,Paid Ads,2023-12-10
+161,CUS-000161,Nour Ibrahim,Tanta,Consumer,Organic Search,2025-10-02
+162,CUS-000162,Youssef Mahmoud,Suez,Wholesale,In-Store,2021-05-01
+163,CUS-000163,Adam Mahmoud,Zagazig,Consumer,Paid Ads,2024-11-26
+164,CUS-000164,Salma Hassan,Tanta,Consumer,Email,2023-12-24
+165,CUS-000165,Ziad Nabil,Port Said,Consumer,Paid Ads,2025-01-01
+166,CUS-000166,Karim Adel,Ismailia,Small Business,Organic Search,2025-08-01
+167,CUS-000167,Ali Mahmoud,Port Said,Consumer,Organic Search,2024-02-24
+168,CUS-000168,Nour Adel,Suez,Consumer,Referral,2025-08-19
+169,CUS-000169,Nour Sayed,Zagazig,Small Business,Social Media,2025-01-12
+170,CUS-000170,Farah Mostafa,Luxor,Consumer,Social Media,2024-06-21
+171,CUS-000171,Salma Samir,Assiut,Consumer,Email,2023-02-10
+172,CUS-000172,Mariam Sayed,Mansoura,Consumer,Paid Ads,2023-02-12
+173,CUS-000173,Malek Sayed,Assiut,Consumer,In-Store,2023-01-22
+174,CUS-000174,Ali Hassan,Zagazig,Consumer,Organic Search,2022-03-29
+175,CUS-000175,Mariam Mahmoud,Suez,Consumer,Social Media,2021-05-23
+176,CUS-000176,Hana Fathy,Alexandria,Consumer,Referral,2022-06-05
+177,CUS-000177,Ziad Tarek,Suez,Small Business,Social Media,2023-02-12
+178,CUS-000178,Amr Ibrahim,Assiut,Consumer,Organic Search,2022-04-15
+179,CUS-000179,Omar Farouk,Luxor,Small Business,Organic Search,2021-03-11
+180,CUS-000180,Amr Samir,Ismailia,Wholesale,Email,2023-01-26
+181,CUS-000181,Karim Ibrahim,Assiut,Small Business,Organic Search,2022-03-31
+182,CUS-000182,Ziad Samir,Mansoura,Consumer,Referral,2023-03-26
+183,CUS-000183,Jana Nabil,Tanta,Small Business,Paid Ads,2023-09-19
+184,CUS-000184,Malek Fathy,Tanta,Corporate,Social Media,2024-09-25
+185,CUS-000185,Nour Fathy,Assiut,Consumer,Email,2022-06-13
+186,CUS-000186,Jana Nabil,Alexandria,Consumer,Social Media,2024-09-01
+187,CUS-000187,Hana Nabil,Port Said,Wholesale,Paid Ads,2023-03-27
+188,CUS-000188,Omar Fathy,Tanta,Small Business,Paid Ads,2025-11-12
+189,CUS-000189,Mariam Nabil,Ismailia,Consumer,In-Store,2022-06-23
+190,CUS-000190,Youssef Tarek,Cairo,Consumer,Referral,2022-06-05
+191,CUS-000191,Omar Khaled,Mansoura,Small Business,Email,2023-03-10
+192,CUS-000192,Ali Tarek,Tanta,Consumer,Organic Search,2021-10-29
+193,CUS-000193,Farah Nabil,Suez,Small Business,In-Store,2022-02-13
+194,CUS-000194,Farah Hassan,Suez,Consumer,Email,2021-06-22
+195,CUS-000195,Amr Adel,Cairo,Consumer,Paid Ads,2025-09-15
+196,CUS-000196,Salma Fathy,Suez,Consumer,Referral,2025-09-06
+197,CUS-000197,Mariam Fathy,Luxor,Consumer,In-Store,2024-02-07
+198,CUS-000198,Youssef Sayed,Alexandria,Small Business,Email,2022-10-04
+199,CUS-000199,Adam Ibrahim,Cairo,Wholesale,Referral,2022-12-30
+200,CUS-000200,Malek Farouk,Luxor,Consumer,Paid Ads,2023-10-24
+201,CUS-000201,Omar Hassan,Cairo,Consumer,Social Media,2021-09-11
+202,CUS-000202,Youssef Farouk,Alexandria,Consumer,Paid Ads,2025-01-10
+203,CUS-000203,Omar Hassan,Tanta,Consumer,Organic Search,2025-08-23
+204,CUS-000204,Jana Ibrahim,Cairo,Small Business,Social Media,2022-07-09
+205,CUS-000205,Amr Sayed,Tanta,Consumer,Paid Ads,2024-04-09
+206,CUS-000206,Ziad Fathy,Mansoura,Small Business,Email,2021-04-08
+207,CUS-000207,Laila Nabil,Luxor,Consumer,In-Store,2024-10-05
+208,CUS-000208,Ali Mostafa,Giza,Consumer,Social Media,2024-01-17
+209,CUS-000209,Omar Farouk,Giza,Wholesale,In-Store,2021-06-17
+210,CUS-000210,Jana Mostafa,Suez,Wholesale,In-Store,2024-06-07
+211,CUS-000211,Salma Hassan,Luxor,Consumer,Email,2023-01-28
+212,CUS-000212,Laila Hassan,Assiut,Consumer,In-Store,2024-11-07
+213,CUS-000213,Hana Samir,Zagazig,Consumer,Referral,2022-06-01
+214,CUS-000214,Ali Khaled,Giza,Consumer,Social Media,2021-09-03
+215,CUS-000215,Laila Sayed,Giza,Small Business,Referral,2022-07-06
+216,CUS-000216,Omar Nabil,Port Said,Consumer,Referral,2024-11-05
+217,CUS-000217,Hana Ibrahim,Suez,Small Business,Organic Search,2021-05-21
+218,CUS-000218,Mariam Mostafa,Assiut,Small Business,Paid Ads,2024-08-22
+219,CUS-000219,Salma Ibrahim,Suez,Consumer,Paid Ads,2021-05-29
+220,CUS-000220,Adam Samir,Ismailia,Small Business,Referral,2021-05-06
+221,CUS-000221,Laila Hassan,Assiut,Corporate,Paid Ads,2025-02-19
+222,CUS-000222,Karim Nabil,Giza,Small Business,Referral,2021-04-17
+223,CUS-000223,Karim Ibrahim,Mansoura,Consumer,Referral,2021-04-17
+224,CUS-000224,Karim Hassan,Ismailia,Consumer,Paid Ads,2024-04-12
+225,CUS-000225,Ali Tarek,Luxor,Consumer,Social Media,2022-01-13
+226,CUS-000226,Malek Mahmoud,Port Said,Small Business,Referral,2021-04-08
+227,CUS-000227,Omar Mahmoud,Ismailia,Consumer,Email,2023-08-20
+228,CUS-000228,Farah Mostafa,Cairo,Consumer,Paid Ads,2022-11-25
+229,CUS-000229,Malek Ibrahim,Suez,Wholesale,Referral,2022-02-09
+230,CUS-000230,Amr Fathy,Zagazig,Small Business,Referral,2021-01-14
+231,CUS-000231,Malek Mahmoud,Giza,Consumer,Referral,2023-09-16
+232,CUS-000232,Youssef Tarek,Ismailia,Small Business,Email,2024-11-20
+233,CUS-000233,Youssef Hassan,Suez,Consumer,Referral,2021-02-13
+234,CUS-000234,Nour Mahmoud,Giza,Consumer,In-Store,2025-06-25
+235,CUS-000235,Adam Farouk,Luxor,Consumer,Paid Ads,2022-03-02
+236,CUS-000236,Mariam Khaled,Cairo,Consumer,Social Media,2024-01-25
+237,CUS-000237,Youssef Adel,Suez,Wholesale,Organic Search,2022-08-12
+238,CUS-000238,Mariam Fathy,Assiut,Small Business,Paid Ads,2023-09-05
+239,CUS-000239,Laila Samir,Giza,Consumer,In-Store,2021-07-06
+240,CUS-000240,Laila Nabil,Alexandria,Consumer,Referral,2023-09-01
+241,CUS-000241,Nour Mahmoud,Luxor,Wholesale,Referral,2021-10-26
+242,CUS-000242,Mariam Khaled,Assiut,Wholesale,Referral,2021-11-16
+243,CUS-000243,Adam Mostafa,Luxor,Wholesale,Organic Search,2023-07-09
+244,CUS-000244,Farah Mostafa,Cairo,Consumer,Email,2025-06-24
+245,CUS-000245,Laila Samir,Zagazig,Consumer,Paid Ads,2024-11-08
+246,CUS-000246,Ali Tarek,Luxor,Consumer,Social Media,2024-03-31
+247,CUS-000247,Farah Ibrahim,Zagazig,Consumer,Email,2022-10-28
+248,CUS-000248,Karim Hassan,Giza,Small Business,Organic Search,2022-05-07
+249,CUS-000249,Hana Hassan,Port Said,Consumer,In-Store,2021-05-14
+250,CUS-000250,Ali Adel,Mansoura,Consumer,Paid Ads,2023-03-04
+251,CUS-000251,Adam Samir,Mansoura,Consumer,Email,2022-07-11
+252,CUS-000252,Farah Ibrahim,Ismailia,Consumer,In-Store,2023-11-27
+253,CUS-000253,Salma Ibrahim,Alexandria,Consumer,Organic Search,2022-03-22
+254,CUS-000254,Laila Khaled,Assiut,Small Business,Referral,2025-04-11
+255,CUS-000255,Adam Mahmoud,Alexandria,Consumer,Referral,2024-04-07
+256,CUS-000256,Adam Farouk,Alexandria,Consumer,In-Store,2024-01-29
+257,CUS-000257,Mariam Khaled,Mansoura,Consumer,Social Media,2023-08-09
+258,CUS-000258,Nour Samir,Ismailia,Consumer,Social Media,2021-09-25
+259,CUS-000259,Ziad Tarek,Luxor,Corporate,Referral,2024-07-02
+260,CUS-000260,Ali Ibrahim,Ismailia,Corporate,Social Media,2025-10-07
+261,CUS-000261,Karim Sayed,Giza,Consumer,Email,2021-05-09
+262,CUS-000262,Salma Mostafa,Suez,Wholesale,Email,2022-10-04
+263,CUS-000263,Omar Fathy,Port Said,Small Business,Social Media,2022-01-10
+264,CUS-000264,Amr Ibrahim,Assiut,Consumer,Email,2021-11-25
+265,CUS-000265,Farah Fathy,Port Said,Small Business,Referral,2021-02-07
+266,CUS-000266,Omar Adel,Zagazig,Small Business,Email,2021-02-24
+267,CUS-000267,Ali Sayed,Cairo,Small Business,Organic Search,2024-05-31
+268,CUS-000268,Youssef Adel,Mansoura,Corporate,Referral,2025-05-02
+269,CUS-000269,Mariam Khaled,Tanta,Corporate,Organic Search,2023-03-07
+270,CUS-000270,Mariam Khaled,Port Said,Consumer,In-Store,2023-05-01
+271,CUS-000271,Salma Hassan,Assiut,Wholesale,Email,2025-04-22
+272,CUS-000272,Omar Khaled,Assiut,Consumer,In-Store,2021-04-03
+273,CUS-000273,Farah Mostafa,Luxor,Consumer,Social Media,2022-03-31
+274,CUS-000274,Farah Ibrahim,Ismailia,Consumer,Referral,2023-01-21
+275,CUS-000275,Amr Nabil,Alexandria,Consumer,In-Store,2023-06-12
+276,CUS-000276,Ali Sayed,Giza,Consumer,Referral,2021-05-05
+277,CUS-000277,Amr Adel,Port Said,Consumer,Referral,2021-02-21
+278,CUS-000278,Nour Nabil,Port Said,Corporate,Email,2022-03-04
+279,CUS-000279,Malek Hassan,Ismailia,Consumer,Email,2024-06-23
+280,CUS-000280,Amr Tarek,Zagazig,Consumer,Organic Search,2022-10-25
+281,CUS-000281,Karim Nabil,Alexandria,Small Business,Email,2023-07-25
+282,CUS-000282,Ali Khaled,Zagazig,Consumer,Paid Ads,2021-08-26
+283,CUS-000283,Karim Farouk,Suez,Consumer,Referral,2022-11-11
+284,CUS-000284,Omar Sayed,Tanta,Small Business,Referral,2022-10-15
+285,CUS-000285,Youssef Mahmoud,Suez,Consumer,In-Store,2025-09-06
+286,CUS-000286,Malek Ibrahim,Ismailia,Consumer,Organic Search,2021-12-13
+287,CUS-000287,Adam Tarek,Zagazig,Consumer,Email,2021-07-14
+288,CUS-000288,Nour Farouk,Tanta,Corporate,Social Media,2021-09-05
+289,CUS-000289,Laila Nabil,Mansoura,Consumer,Social Media,2022-05-30
+290,CUS-000290,Ali Khaled,Mansoura,Small Business,Paid Ads,2025-11-28
+291,CUS-000291,Malek Nabil,Alexandria,Consumer,In-Store,2024-04-16
+292,CUS-000292,Ali Hassan,Ismailia,Consumer,Social Media,2025-10-14
+293,CUS-000293,Salma Adel,Zagazig,Consumer,Referral,2025-01-14
+294,CUS-000294,Salma Mahmoud,Luxor,Corporate,Organic Search,2023-08-21
+295,CUS-000295,Karim Samir,Assiut,Corporate,Social Media,2024-12-01
+296,CUS-000296,Jana Mostafa,Mansoura,Consumer,Email,2021-06-26
+297,CUS-000297,Malek Sayed,Zagazig,Wholesale,Referral,2023-11-01
+298,CUS-000298,Karim Hassan,Cairo,Consumer,Paid Ads,2025-07-22
+299,CUS-000299,Laila Tarek,Cairo,Small Business,Paid Ads,2021-11-30
+300,CUS-000300,Omar Mostafa,Port Said,Consumer,In-Store,2021-12-03
+301,CUS-000301,Omar Farouk,Assiut,Consumer,In-Store,2024-09-04
+302,CUS-000302,Karim Hassan,Suez,Consumer,Paid Ads,2022-08-29
+303,CUS-000303,Adam Sayed,Mansoura,Consumer,In-Store,2024-03-29
+304,CUS-000304,Ali Khaled,Assiut,Consumer,Organic Search,2024-01-29
+305,CUS-000305,Nour Mostafa,Giza,Small Business,Organic Search,2023-05-25
+306,CUS-000306,Ziad Samir,Assiut,Consumer,Organic Search,2023-01-21
+307,CUS-000307,Jana Mostafa,Zagazig,Consumer,Email,2024-01-10
+308,CUS-000308,Mariam Adel,Luxor,Consumer,Referral,2024-04-06
+309,CUS-000309,Malek Fathy,Suez,Consumer,Organic Search,2021-01-13
+310,CUS-000310,Farah Adel,Ismailia,Consumer,Email,2024-01-25
+311,CUS-000311,Ziad Sayed,Suez,Consumer,Paid Ads,2022-01-20
+312,CUS-000312,Farah Khaled,Ismailia,Wholesale,Organic Search,2022-07-13
+313,CUS-000313,Mariam Nabil,Tanta,Consumer,Paid Ads,2021-01-14
+314,CUS-000314,Mariam Hassan,Alexandria,Consumer,Social Media,2025-08-07
+315,CUS-000315,Karim Hassan,Zagazig,Consumer,Paid Ads,2022-12-05
+316,CUS-000316,Ali Ibrahim,Zagazig,Wholesale,Referral,2022-09-23
+317,CUS-000317,Omar Khaled,Ismailia,Consumer,Social Media,2024-03-21
+318,CUS-000318,Jana Mahmoud,Assiut,Small Business,Referral,2025-07-18
+319,CUS-000319,Omar Mahmoud,Mansoura,Consumer,Social Media,2025-12-18
+320,CUS-000320,Omar Adel,Mansoura,Corporate,Social Media,2021-10-13
+321,CUS-000321,Amr Sayed,Giza,Consumer,Organic Search,2022-04-17
+322,CUS-000322,Jana Sayed,Assiut,Consumer,In-Store,2025-08-13
+323,CUS-000323,Jana Ibrahim,Giza,Consumer,Organic Search,2021-11-17
+324,CUS-000324,Ziad Farouk,Mansoura,Wholesale,Social Media,2021-07-31
+325,CUS-000325,Hana Tarek,Luxor,Consumer,Referral,2023-04-18
+326,CUS-000326,Hana Fathy,Suez,Wholesale,In-Store,2024-12-27
+327,CUS-000327,Omar Mahmoud,Luxor,Consumer,Paid Ads,2024-02-17
+328,CUS-000328,Karim Nabil,Alexandria,Consumer,Email,2025-07-28
+329,CUS-000329,Nour Mahmoud,Zagazig,Consumer,Organic Search,2022-01-26
+330,CUS-000330,Hana Hassan,Cairo,Consumer,Paid Ads,2022-04-08
+331,CUS-000331,Jana Adel,Luxor,Consumer,Social Media,2024-03-05
+332,CUS-000332,Salma Ibrahim,Cairo,Consumer,In-Store,2025-09-19
+333,CUS-000333,Adam Ibrahim,Zagazig,Corporate,Social Media,2021-12-28
+334,CUS-000334,Karim Hassan,Cairo,Consumer,Email,2025-03-06
+335,CUS-000335,Ali Mostafa,Tanta,Consumer,Email,2025-01-31
+336,CUS-000336,Hana Farouk,Tanta,Consumer,Organic Search,2022-12-10
+337,CUS-000337,Karim Nabil,Mansoura,Small Business,Email,2022-12-23
+338,CUS-000338,Ziad Hassan,Suez,Consumer,Email,2022-02-07
+339,CUS-000339,Ziad Hassan,Tanta,Consumer,Social Media,2022-06-06
+340,CUS-000340,Adam Mahmoud,Suez,Consumer,Email,2025-11-17
+341,CUS-000341,Malek Tarek,Suez,Consumer,Referral,2024-06-08
+342,CUS-000342,Adam Fathy,Luxor,Consumer,Paid Ads,2021-10-24
+343,CUS-000343,Karim Khaled,Mansoura,Consumer,Referral,2022-06-09
+344,CUS-000344,Mariam Ibrahim,Assiut,Consumer,Paid Ads,2025-08-03
+345,CUS-000345,Karim Ibrahim,Giza,Wholesale,Email,2021-11-26
+346,CUS-000346,Karim Hassan,Luxor,Consumer,Email,2023-08-22
+347,CUS-000347,Hana Hassan,Alexandria,Small Business,Referral,2021-01-27
+348,CUS-000348,Salma Nabil,Zagazig,Consumer,Organic Search,2021-01-31
+349,CUS-000349,Nour Khaled,Luxor,Consumer,Email,2021-02-23
+350,CUS-000350,Hana Sayed,Assiut,Consumer,Email,2024-07-20
+351,CUS-000351,Jana Farouk,Tanta,Consumer,In-Store,2024-09-14
+352,CUS-000352,Omar Ibrahim,Port Said,Consumer,Organic Search,2022-12-19
+353,CUS-000353,Farah Tarek,Zagazig,Consumer,Social Media,2022-06-20
+354,CUS-000354,Ziad Adel,Tanta,Consumer,Email,2024-03-01
+355,CUS-000355,Youssef Samir,Luxor,Consumer,In-Store,2025-05-30
+356,CUS-000356,Youssef Adel,Suez,Small Business,In-Store,2022-05-19
+357,CUS-000357,Youssef Tarek,Giza,Consumer,Referral,2024-01-04
+358,CUS-000358,Mariam Sayed,Cairo,Consumer,Email,2021-08-14
+359,CUS-000359,Ziad Nabil,Zagazig,Consumer,Email,2021-11-26
+360,CUS-000360,Youssef Mostafa,Suez,Wholesale,Social Media,2021-10-18
+361,CUS-000361,Hana Fathy,Assiut,Small Business,Referral,2022-05-02
+362,CUS-000362,Mariam Adel,Giza,Small Business,Organic Search,2023-01-01
+363,CUS-000363,Nour Adel,Zagazig,Consumer,In-Store,2024-10-18
+364,CUS-000364,Nour Sayed,Port Said,Small Business,Email,2024-03-01
+365,CUS-000365,Youssef Khaled,Alexandria,Consumer,Social Media,2022-02-24
+366,CUS-000366,Omar Hassan,Cairo,Consumer,Organic Search,2024-09-03
+367,CUS-000367,Amr Adel,Mansoura,Corporate,Social Media,2022-01-28
+368,CUS-000368,Farah Farouk,Tanta,Wholesale,Email,2022-08-19
+369,CUS-000369,Malek Farouk,Cairo,Corporate,In-Store,2022-05-05
+370,CUS-000370,Jana Samir,Tanta,Consumer,Email,2021-02-05
+371,CUS-000371,Adam Farouk,Ismailia,Consumer,In-Store,2023-09-19
+372,CUS-000372,Omar Adel,Giza,Consumer,Email,2021-12-15
+373,CUS-000373,Salma Fathy,Tanta,Small Business,Referral,2021-08-25
+374,CUS-000374,Karim Tarek,Ismailia,Consumer,Paid Ads,2024-03-05
+375,CUS-000375,Amr Khaled,Luxor,Small Business,Paid Ads,2024-04-02
+376,CUS-000376,Nour Tarek,Tanta,Consumer,In-Store,2024-09-20
+377,CUS-000377,Youssef Ibrahim,Giza,Consumer,Organic Search,2024-09-08
+378,CUS-000378,Youssef Fathy,Alexandria,Consumer,Referral,2022-05-15
+379,CUS-000379,Amr Khaled,Suez,Consumer,Organic Search,2023-04-27
+380,CUS-000380,Youssef Farouk,Luxor,Consumer,Paid Ads,2023-11-29
+381,CUS-000381,Jana Sayed,Suez,Consumer,In-Store,2024-12-25
+382,CUS-000382,Mariam Adel,Port Said,Consumer,Referral,2025-03-11
+383,CUS-000383,Omar Fathy,Zagazig,Consumer,Email,2023-03-13
+384,CUS-000384,Malek Khaled,Mansoura,Corporate,Organic Search,2023-10-18
+385,CUS-000385,Hana Nabil,Mansoura,Corporate,Paid Ads,2022-02-01
+386,CUS-000386,Malek Sayed,Luxor,Small Business,In-Store,2023-03-11
+387,CUS-000387,Jana Tarek,Zagazig,Consumer,Organic Search,2023-08-18
+388,CUS-000388,Youssef Khaled,Luxor,Consumer,Organic Search,2021-01-04
+389,CUS-000389,Youssef Fathy,Cairo,Consumer,Referral,2021-08-14
+390,CUS-000390,Karim Sayed,Alexandria,Consumer,Paid Ads,2025-06-16
+391,CUS-000391,Ali Sayed,Assiut,Wholesale,Referral,2023-08-26
+392,CUS-000392,Karim Mahmoud,Giza,Consumer,In-Store,2023-05-10
+393,CUS-000393,Laila Nabil,Tanta,Consumer,Social Media,2024-09-30
+394,CUS-000394,Jana Nabil,Luxor,Small Business,Email,2025-08-27
+395,CUS-000395,Omar Adel,Cairo,Consumer,Social Media,2022-01-28
+396,CUS-000396,Omar Fathy,Mansoura,Small Business,Email,2023-10-26
+397,CUS-000397,Mariam Hassan,Luxor,Consumer,Social Media,2022-08-05
+398,CUS-000398,Ziad Ibrahim,Giza,Wholesale,Email,2025-03-30
+399,CUS-000399,Ziad Nabil,Mansoura,Consumer,Paid Ads,2024-04-23
+400,CUS-000400,Youssef Fathy,Mansoura,Small Business,Paid Ads,2025-07-06
+401,CUS-000401,Mariam Nabil,Alexandria,Consumer,Paid Ads,2021-03-17
+402,CUS-000402,Karim Mostafa,Mansoura,Small Business,Organic Search,2022-12-22
+403,CUS-000403,Karim Hassan,Zagazig,Consumer,In-Store,2022-07-16
+404,CUS-000404,Ziad Hassan,Assiut,Consumer,Email,2025-03-05
+405,CUS-000405,Malek Mostafa,Giza,Corporate,Paid Ads,2025-01-13
+406,CUS-000406,Ziad Farouk,Luxor,Consumer,In-Store,2024-09-20
+407,CUS-000407,Omar Mahmoud,Ismailia,Consumer,Organic Search,2022-09-01
+408,CUS-000408,Malek Nabil,Zagazig,Wholesale,Social Media,2025-12-23
+409,CUS-000409,Karim Khaled,Port Said,Consumer,Organic Search,2021-03-17
+410,CUS-000410,Farah Fathy,Assiut,Consumer,Email,2021-02-26
+411,CUS-000411,Salma Fathy,Alexandria,Consumer,Referral,2024-06-01
+412,CUS-000412,Jana Mostafa,Port Said,Consumer,Paid Ads,2025-03-05
+413,CUS-000413,Omar Khaled,Cairo,Consumer,Referral,2022-12-29
+414,CUS-000414,Adam Sayed,Suez,Consumer,Paid Ads,2021-03-25
+415,CUS-000415,Nour Hassan,Port Said,Consumer,Email,2022-03-25
+416,CUS-000416,Nour Nabil,Tanta,Corporate,Paid Ads,2021-07-31
+417,CUS-000417,Karim Hassan,Zagazig,Consumer,Paid Ads,2022-10-26
+418,CUS-000418,Farah Mahmoud,Ismailia,Corporate,Social Media,2023-06-21
+419,CUS-000419,Laila Hassan,Giza,Consumer,Paid Ads,2021-09-19
+420,CUS-000420,Ali Ibrahim,Luxor,Consumer,Social Media,2021-06-14
+421,CUS-000421,Farah Mahmoud,Assiut,Consumer,In-Store,2021-01-02
+422,CUS-000422,Mariam Mostafa,Assiut,Consumer,Paid Ads,2023-12-04
+423,CUS-000423,Nour Mostafa,Assiut,Consumer,Paid Ads,2023-02-26
+424,CUS-000424,Malek Farouk,Mansoura,Small Business,Social Media,2025-12-01
+425,CUS-000425,Mariam Ibrahim,Port Said,Consumer,Referral,2022-01-15
+426,CUS-000426,Farah Mahmoud,Alexandria,Consumer,Social Media,2021-02-05
+427,CUS-000427,Ali Adel,Ismailia,Consumer,Organic Search,2022-05-12
+428,CUS-000428,Malek Mostafa,Zagazig,Consumer,Social Media,2021-03-01
+429,CUS-000429,Amr Mostafa,Port Said,Consumer,Social Media,2024-11-15
+430,CUS-000430,Hana Fathy,Ismailia,Consumer,Paid Ads,2025-12-07
+431,CUS-000431,Youssef Nabil,Alexandria,Small Business,Social Media,2021-11-09
+432,CUS-000432,Nour Sayed,Tanta,Consumer,Paid Ads,2023-07-08
+433,CUS-000433,Nour Samir,Zagazig,Consumer,Paid Ads,2023-02-01
+434,CUS-000434,Hana Sayed,Alexandria,Consumer,Social Media,2023-03-15
+435,CUS-000435,Adam Hassan,Alexandria,Consumer,Referral,2022-04-14
+436,CUS-000436,Mariam Fathy,Giza,Small Business,Organic Search,2021-03-09
+437,CUS-000437,Farah Hassan,Mansoura,Wholesale,Referral,2025-09-11
+438,CUS-000438,Adam Samir,Tanta,Consumer,Referral,2021-04-22
+439,CUS-000439,Youssef Khaled,Zagazig,Consumer,Paid Ads,2022-03-07
+440,CUS-000440,Ali Hassan,Luxor,Small Business,Organic Search,2023-04-05
+441,CUS-000441,Malek Farouk,Suez,Small Business,Paid Ads,2025-05-14
+442,CUS-000442,Mariam Sayed,Giza,Small Business,Paid Ads,2021-04-27
+443,CUS-000443,Adam Tarek,Zagazig,Consumer,Organic Search,2022-08-18
+444,CUS-000444,Jana Khaled,Cairo,Consumer,Social Media,2021-12-17
+445,CUS-000445,Malek Farouk,Cairo,Consumer,Referral,2024-05-08
+446,CUS-000446,Laila Sayed,Luxor,Small Business,In-Store,2025-07-28
+447,CUS-000447,Farah Khaled,Suez,Wholesale,Paid Ads,2021-03-24
+448,CUS-000448,Laila Farouk,Cairo,Consumer,Organic Search,2022-04-04
+449,CUS-000449,Salma Samir,Ismailia,Consumer,In-Store,2023-08-22
+450,CUS-000450,Ziad Adel,Ismailia,Wholesale,Paid Ads,2022-10-07
+451,CUS-000451,Nour Adel,Cairo,Corporate,In-Store,2021-10-06
+452,CUS-000452,Amr Samir,Assiut,Consumer,Paid Ads,2025-08-02
+453,CUS-000453,Nour Ibrahim,Assiut,Consumer,Organic Search,2024-10-06
+454,CUS-000454,Farah Fathy,Assiut,Consumer,Social Media,2022-03-21
+455,CUS-000455,Salma Nabil,Giza,Consumer,Social Media,2021-09-24
+456,CUS-000456,Ali Ibrahim,Alexandria,Consumer,Organic Search,2025-12-26
+457,CUS-000457,Malek Mahmoud,Assiut,Consumer,Organic Search,2024-11-16
+458,CUS-000458,Omar Tarek,Tanta,Consumer,Social Media,2022-12-10
+459,CUS-000459,Nour Samir,Port Said,Small Business,Paid Ads,2023-04-15
+460,CUS-000460,Mariam Farouk,Suez,Small Business,Email,2025-12-04
+461,CUS-000461,Amr Adel,Giza,Consumer,Email,2024-07-15
+462,CUS-000462,Mariam Hassan,Mansoura,Consumer,Email,2025-06-26
+463,CUS-000463,Malek Ibrahim,Luxor,Consumer,In-Store,2024-09-16
+464,CUS-000464,Youssef Ibrahim,Suez,Wholesale,Referral,2025-07-12
+465,CUS-000465,Malek Mahmoud,Zagazig,Small Business,In-Store,2025-11-14
+466,CUS-000466,Youssef Hassan,Tanta,Small Business,In-Store,2025-07-12
+467,CUS-000467,Amr Samir,Assiut,Consumer,Social Media,2021-05-17
+468,CUS-000468,Youssef Tarek,Tanta,Consumer,Email,2025-11-13
+469,CUS-000469,Mariam Sayed,Cairo,Consumer,Email,2025-01-28
+470,CUS-000470,Karim Samir,Giza,Consumer,Social Media,2021-03-09
+471,CUS-000471,Jana Mostafa,Suez,Corporate,Paid Ads,2021-06-17
+472,CUS-000472,Mariam Fathy,Ismailia,Consumer,Social Media,2024-04-17
+473,CUS-000473,Farah Hassan,Alexandria,Consumer,In-Store,2022-06-30
+474,CUS-000474,Jana Fathy,Tanta,Small Business,Organic Search,2025-01-13
+475,CUS-000475,Mariam Adel,Suez,Consumer,Email,2023-01-08
+476,CUS-000476,Youssef Samir,Cairo,Small Business,In-Store,2025-02-28
+477,CUS-000477,Ziad Hassan,Luxor,Consumer,Paid Ads,2023-01-05
+478,CUS-000478,Nour Adel,Mansoura,Consumer,Paid Ads,2021-03-27
+479,CUS-000479,Malek Ibrahim,Alexandria,Consumer,Social Media,2025-11-15
+480,CUS-000480,Youssef Fathy,Giza,Consumer,Referral,2022-04-04
+481,CUS-000481,Mariam Hassan,Port Said,Consumer,Organic Search,2025-04-27
+482,CUS-000482,Adam Sayed,Cairo,Small Business,Email,2024-04-05
+483,CUS-000483,Adam Sayed,Zagazig,Wholesale,Referral,2024-02-13
+484,CUS-000484,Mariam Hassan,Giza,Consumer,Social Media,2023-06-08
+485,CUS-000485,Omar Tarek,Mansoura,Corporate,Social Media,2021-06-24
+486,CUS-000486,Amr Nabil,Alexandria,Consumer,Paid Ads,2022-11-07
+487,CUS-000487,Karim Sayed,Suez,Wholesale,Referral,2024-12-14
+488,CUS-000488,Ziad Adel,Cairo,Consumer,Email,2023-03-11
+489,CUS-000489,Nour Fathy,Assiut,Consumer,Organic Search,2022-10-14
+490,CUS-000490,Nour Farouk,Port Said,Wholesale,In-Store,2022-04-04
+491,CUS-000491,Omar Nabil,Tanta,Consumer,In-Store,2023-01-28
+492,CUS-000492,Nour Khaled,Ismailia,Consumer,Organic Search,2021-11-26
+493,CUS-000493,Amr Hassan,Cairo,Small Business,Email,2021-08-18
+494,CUS-000494,Amr Khaled,Tanta,Consumer,Social Media,2024-12-11
+495,CUS-000495,Farah Fathy,Cairo,Wholesale,Social Media,2023-09-25
+496,CUS-000496,Malek Khaled,Luxor,Consumer,Social Media,2021-09-23
+497,CUS-000497,Adam Adel,Port Said,Wholesale,Social Media,2022-07-10
+498,CUS-000498,Ziad Nabil,Cairo,Wholesale,Referral,2022-08-30
+499,CUS-000499,Laila Mahmoud,Port Said,Small Business,Email,2024-05-22
+500,CUS-000500,Ziad Khaled,Assiut,Corporate,Organic Search,2024-06-27
+501,CUS-000501,Malek Nabil,Port Said,Consumer,In-Store,2021-08-22
+502,CUS-000502,Ali Hassan,Suez,Consumer,Social Media,2023-06-18
+503,CUS-000503,Malek Khaled,Mansoura,Wholesale,Referral,2021-09-14
+504,CUS-000504,Hana Fathy,Giza,Wholesale,Social Media,2023-01-27
+505,CUS-000505,Farah Fathy,Suez,Consumer,In-Store,2024-12-26
+506,CUS-000506,Jana Hassan,Port Said,Consumer,Social Media,2024-05-15
+507,CUS-000507,Malek Samir,Alexandria,Consumer,Email,2024-08-08
+508,CUS-000508,Ziad Adel,Luxor,Wholesale,In-Store,2025-05-26
+509,CUS-000509,Laila Sayed,Suez,Consumer,Organic Search,2023-10-26
+510,CUS-000510,Omar Nabil,Luxor,Consumer,Referral,2024-05-26
+511,CUS-000511,Adam Hassan,Assiut,Small Business,Email,2022-08-02
+512,CUS-000512,Jana Mahmoud,Zagazig,Consumer,In-Store,2024-01-07
+513,CUS-000513,Ziad Farouk,Assiut,Corporate,Organic Search,2023-11-11
+514,CUS-000514,Laila Mahmoud,Suez,Consumer,Organic Search,2023-03-31
+515,CUS-000515,Amr Samir,Port Said,Consumer,Social Media,2022-02-20
+516,CUS-000516,Omar Mostafa,Giza,Consumer,In-Store,2025-05-31
+517,CUS-000517,Laila Ibrahim,Suez,Corporate,Social Media,2024-12-31
+518,CUS-000518,Amr Adel,Tanta,Consumer,Email,2024-08-11
+519,CUS-000519,Mariam Mahmoud,Suez,Consumer,Email,2025-12-22
+520,CUS-000520,Omar Fathy,Luxor,Consumer,Paid Ads,2025-02-02
+521,CUS-000521,Mariam Mahmoud,Port Said,Consumer,Social Media,2021-11-17
+522,CUS-000522,Youssef Khaled,Suez,Small Business,Organic Search,2025-01-09
+523,CUS-000523,Youssef Farouk,Mansoura,Consumer,Organic Search,2024-12-29
+524,CUS-000524,Malek Farouk,Assiut,Small Business,In-Store,2022-09-26
+525,CUS-000525,Laila Hassan,Zagazig,Wholesale,Social Media,2022-01-04
+526,CUS-000526,Salma Mostafa,Zagazig,Small Business,Paid Ads,2021-01-22
+527,CUS-000527,Omar Tarek,Cairo,Consumer,In-Store,2024-12-27
+528,CUS-000528,Amr Tarek,Tanta,Consumer,Social Media,2025-02-25
+529,CUS-000529,Omar Tarek,Ismailia,Consumer,Referral,2022-02-10
+530,CUS-000530,Farah Adel,Luxor,Small Business,Organic Search,2024-02-19
+531,CUS-000531,Ziad Farouk,Suez,Consumer,Organic Search,2025-01-21
+532,CUS-000532,Laila Ibrahim,Assiut,Consumer,Email,2022-06-20
+533,CUS-000533,Youssef Nabil,Port Said,Consumer,In-Store,2022-05-27
+534,CUS-000534,Farah Sayed,Alexandria,Small Business,In-Store,2024-11-14
+535,CUS-000535,Nour Sayed,Suez,Consumer,In-Store,2021-08-01
+536,CUS-000536,Omar Ibrahim,Alexandria,Small Business,Organic Search,2023-12-19
+537,CUS-000537,Karim Samir,Mansoura,Small Business,Organic Search,2021-01-18
+538,CUS-000538,Adam Adel,Ismailia,Small Business,Paid Ads,2022-04-28
+539,CUS-000539,Ali Fathy,Luxor,Consumer,Referral,2024-04-01
+540,CUS-000540,Salma Mostafa,Luxor,Corporate,In-Store,2023-01-11
+541,CUS-000541,Youssef Mostafa,Luxor,Consumer,Referral,2023-02-02
+542,CUS-000542,Amr Farouk,Luxor,Consumer,Organic Search,2025-08-26
+543,CUS-000543,Karim Fathy,Suez,Corporate,Organic Search,2024-03-15
+544,CUS-000544,Youssef Mahmoud,Alexandria,Consumer,Referral,2025-09-14
+545,CUS-000545,Jana Nabil,Assiut,Consumer,Social Media,2023-03-16
+546,CUS-000546,Jana Hassan,Giza,Small Business,Referral,2022-09-07
+547,CUS-000547,Ziad Khaled,Suez,Small Business,Referral,2024-03-12
+548,CUS-000548,Laila Tarek,Alexandria,Small Business,Organic Search,2024-10-10
+549,CUS-000549,Adam Hassan,Ismailia,Consumer,Organic Search,2024-10-16
+550,CUS-000550,Amr Samir,Ismailia,Consumer,In-Store,2021-02-22
+551,CUS-000551,Malek Tarek,Zagazig,Consumer,Social Media,2021-04-11
+552,CUS-000552,Ziad Mostafa,Port Said,Small Business,Referral,2025-02-10
+553,CUS-000553,Salma Tarek,Suez,Consumer,Email,2022-06-26
+554,CUS-000554,Karim Hassan,Giza,Corporate,Paid Ads,2023-01-20
+555,CUS-000555,Salma Tarek,Suez,Small Business,In-Store,2025-02-14
+556,CUS-000556,Ziad Sayed,Tanta,Consumer,Email,2025-02-07
+557,CUS-000557,Amr Fathy,Cairo,Wholesale,Paid Ads,2023-01-30
+558,CUS-000558,Mariam Hassan,Mansoura,Consumer,Organic Search,2022-01-14
+559,CUS-000559,Youssef Mahmoud,Alexandria,Small Business,Paid Ads,2025-06-25
+560,CUS-000560,Malek Nabil,Port Said,Small Business,Paid Ads,2025-10-14
+561,CUS-000561,Youssef Hassan,Cairo,Small Business,Email,2025-08-02
+562,CUS-000562,Jana Sayed,Ismailia,Consumer,Social Media,2024-03-20
+563,CUS-000563,Amr Fathy,Suez,Consumer,Organic Search,2023-12-30
+564,CUS-000564,Ziad Khaled,Cairo,Wholesale,Paid Ads,2022-12-10
+565,CUS-000565,Amr Fathy,Mansoura,Consumer,Paid Ads,2023-03-16
+566,CUS-000566,Amr Khaled,Cairo,Wholesale,Paid Ads,2021-08-17
+567,CUS-000567,Nour Adel,Tanta,Corporate,Email,2021-07-07
+568,CUS-000568,Ziad Mostafa,Suez,Consumer,Paid Ads,2023-08-14
+569,CUS-000569,Farah Ibrahim,Ismailia,Wholesale,Paid Ads,2025-08-30
+570,CUS-000570,Salma Samir,Assiut,Wholesale,Organic Search,2023-11-19
+571,CUS-000571,Jana Adel,Ismailia,Consumer,Organic Search,2023-05-21
+572,CUS-000572,Ziad Nabil,Luxor,Consumer,Social Media,2023-12-05
+573,CUS-000573,Farah Mahmoud,Alexandria,Corporate,In-Store,2022-12-01
+574,CUS-000574,Nour Samir,Port Said,Small Business,Email,2022-06-29
+575,CUS-000575,Nour Nabil,Suez,Wholesale,Referral,2022-12-11
+576,CUS-000576,Nour Tarek,Luxor,Small Business,Referral,2021-07-17
+577,CUS-000577,Laila Ibrahim,Cairo,Consumer,Organic Search,2024-12-28
+578,CUS-000578,Amr Samir,Luxor,Wholesale,Paid Ads,2021-02-03
+579,CUS-000579,Ali Farouk,Tanta,Wholesale,Paid Ads,2021-08-19
+580,CUS-000580,Nour Mostafa,Tanta,Consumer,Organic Search,2025-04-04
+581,CUS-000581,Farah Samir,Ismailia,Consumer,Email,2024-11-10
+582,CUS-000582,Malek Sayed,Port Said,Consumer,Social Media,2021-02-22
+583,CUS-000583,Malek Samir,Alexandria,Small Business,Social Media,2025-11-11
+584,CUS-000584,Youssef Mahmoud,Suez,Small Business,Email,2022-04-28
+585,CUS-000585,Salma Khaled,Suez,Consumer,Organic Search,2021-03-17
+586,CUS-000586,Karim Adel,Ismailia,Consumer,In-Store,2021-05-11
+587,CUS-000587,Ziad Fathy,Cairo,Consumer,Social Media,2021-07-27
+588,CUS-000588,Jana Mahmoud,Ismailia,Consumer,Referral,2021-02-02
+589,CUS-000589,Youssef Adel,Cairo,Consumer,In-Store,2024-08-23
+590,CUS-000590,Jana Adel,Luxor,Wholesale,In-Store,2022-04-03
+591,CUS-000591,Mariam Mostafa,Luxor,Consumer,Organic Search,2024-12-30
+592,CUS-000592,Nour Farouk,Zagazig,Small Business,Referral,2021-10-16
+593,CUS-000593,Jana Mahmoud,Giza,Corporate,Email,2023-12-03
+594,CUS-000594,Nour Fathy,Mansoura,Small Business,Social Media,2024-02-05
+595,CUS-000595,Ali Mostafa,Mansoura,Consumer,In-Store,2025-11-25
+596,CUS-000596,Omar Mahmoud,Suez,Wholesale,Paid Ads,2021-07-03
+597,CUS-000597,Karim Ibrahim,Suez,Small Business,In-Store,2024-06-07
+598,CUS-000598,Youssef Mostafa,Zagazig,Consumer,Organic Search,2021-12-29
+599,CUS-000599,Ali Samir,Ismailia,Small Business,In-Store,2023-08-06
+600,CUS-000600,Amr Nabil,Luxor,Consumer,Organic Search,2023-07-09
+601,CUS-000601,Malek Sayed,Tanta,Small Business,Organic Search,2023-02-24
+602,CUS-000602,Karim Sayed,Tanta,Consumer,Social Media,2023-08-05
+603,CUS-000603,Ali Samir,Mansoura,Consumer,Organic Search,2023-01-31
+604,CUS-000604,Ali Ibrahim,Assiut,Corporate,Organic Search,2025-05-18
+605,CUS-000605,Farah Adel,Assiut,Consumer,Social Media,2023-03-22
+606,CUS-000606,Malek Sayed,Mansoura,Consumer,Paid Ads,2021-03-06
+607,CUS-000607,Youssef Mostafa,Assiut,Consumer,In-Store,2021-11-13
+608,CUS-000608,Mariam Tarek,Giza,Consumer,Referral,2023-11-01
+609,CUS-000609,Farah Hassan,Alexandria,Small Business,Social Media,2023-04-11
+610,CUS-000610,Ali Mahmoud,Tanta,Consumer,Paid Ads,2023-11-26
+611,CUS-000611,Ziad Fathy,Assiut,Consumer,Paid Ads,2025-12-16
+612,CUS-000612,Jana Mostafa,Alexandria,Consumer,Organic Search,2025-05-07
+613,CUS-000613,Omar Samir,Zagazig,Consumer,Paid Ads,2024-05-12
+614,CUS-000614,Ali Fathy,Ismailia,Consumer,Paid Ads,2024-10-19
+615,CUS-000615,Youssef Tarek,Mansoura,Consumer,Social Media,2022-11-23
+616,CUS-000616,Ziad Nabil,Assiut,Consumer,Referral,2022-02-17
+617,CUS-000617,Nour Ibrahim,Mansoura,Small Business,Email,2025-12-11
+618,CUS-000618,Adam Mahmoud,Giza,Consumer,Paid Ads,2024-12-27
+619,CUS-000619,Malek Nabil,Tanta,Consumer,Social Media,2025-07-24
+620,CUS-000620,Adam Adel,Suez,Consumer,Social Media,2022-11-01
+621,CUS-000621,Jana Tarek,Suez,Consumer,Paid Ads,2024-03-18
+622,CUS-000622,Malek Adel,Suez,Consumer,Organic Search,2025-07-10
+623,CUS-000623,Adam Ibrahim,Suez,Consumer,Email,2024-12-18
+624,CUS-000624,Farah Samir,Luxor,Consumer,In-Store,2024-08-03
+625,CUS-000625,Laila Mahmoud,Port Said,Consumer,Paid Ads,2023-02-15
+626,CUS-000626,Salma Farouk,Suez,Consumer,Social Media,2025-12-12
+627,CUS-000627,Nour Mahmoud,Alexandria,Consumer,Email,2025-05-15
+628,CUS-000628,Nour Khaled,Port Said,Consumer,Social Media,2025-01-15
+629,CUS-000629,Salma Nabil,Tanta,Consumer,Referral,2024-06-27
+630,CUS-000630,Farah Khaled,Mansoura,Wholesale,Social Media,2022-10-27
+631,CUS-000631,Farah Samir,Cairo,Small Business,In-Store,2022-11-09
+632,CUS-000632,Omar Farouk,Ismailia,Corporate,Organic Search,2024-07-18
+633,CUS-000633,Mariam Mahmoud,Cairo,Consumer,Social Media,2024-02-13
+634,CUS-000634,Ziad Farouk,Port Said,Consumer,Paid Ads,2025-03-31
+635,CUS-000635,Farah Fathy,Tanta,Consumer,Organic Search,2023-03-02
+636,CUS-000636,Farah Hassan,Alexandria,Consumer,In-Store,2024-01-10
+637,CUS-000637,Ziad Farouk,Ismailia,Consumer,Organic Search,2022-03-22
+638,CUS-000638,Ziad Tarek,Mansoura,Consumer,Email,2023-11-04
+639,CUS-000639,Farah Mahmoud,Suez,Consumer,In-Store,2021-03-13
+640,CUS-000640,Youssef Nabil,Giza,Consumer,Email,2024-12-13
+641,CUS-000641,Adam Sayed,Giza,Wholesale,Referral,2024-04-16
+642,CUS-000642,Ali Ibrahim,Suez,Wholesale,In-Store,2024-09-27
+643,CUS-000643,Amr Hassan,Luxor,Wholesale,Paid Ads,2024-10-30
+644,CUS-000644,Malek Mahmoud,Port Said,Wholesale,Referral,2022-12-26
+645,CUS-000645,Adam Tarek,Luxor,Consumer,Social Media,2025-05-22
+646,CUS-000646,Jana Farouk,Zagazig,Small Business,In-Store,2021-01-30
+647,CUS-000647,Salma Ibrahim,Ismailia,Small Business,Organic Search,2021-12-06
+648,CUS-000648,Ziad Tarek,Cairo,Small Business,In-Store,2022-05-01
+649,CUS-000649,Malek Mostafa,Giza,Consumer,Paid Ads,2021-10-28
+650,CUS-000650,Mariam Khaled,Zagazig,Consumer,Paid Ads,2022-07-07
+651,CUS-000651,Laila Fathy,Suez,Small Business,Organic Search,2025-06-06
+652,CUS-000652,Hana Sayed,Port Said,Small Business,Paid Ads,2023-06-19
+653,CUS-000653,Youssef Tarek,Ismailia,Wholesale,In-Store,2022-12-10
+654,CUS-000654,Nour Ibrahim,Mansoura,Small Business,In-Store,2024-09-30
+655,CUS-000655,Karim Khaled,Port Said,Consumer,Organic Search,2024-05-09
+656,CUS-000656,Malek Samir,Giza,Small Business,Email,2021-10-13
+657,CUS-000657,Nour Farouk,Port Said,Consumer,Email,2022-07-31
+658,CUS-000658,Nour Tarek,Luxor,Consumer,Referral,2024-06-03
+659,CUS-000659,Ziad Nabil,Suez,Consumer,Organic Search,2024-08-25
+660,CUS-000660,Ali Nabil,Mansoura,Consumer,Paid Ads,2025-07-28
+661,CUS-000661,Laila Hassan,Giza,Consumer,In-Store,2024-06-08
+662,CUS-000662,Amr Nabil,Giza,Small Business,Email,2023-09-08
+663,CUS-000663,Laila Mahmoud,Port Said,Consumer,Organic Search,2022-07-18
+664,CUS-000664,Youssef Samir,Luxor,Consumer,In-Store,2022-01-05
+665,CUS-000665,Salma Ibrahim,Ismailia,Small Business,Social Media,2024-06-12
+666,CUS-000666,Karim Fathy,Tanta,Consumer,Paid Ads,2024-05-22
+667,CUS-000667,Ziad Mostafa,Luxor,Corporate,Organic Search,2024-12-26
+668,CUS-000668,Ziad Samir,Assiut,Wholesale,Email,2022-05-17
+669,CUS-000669,Youssef Mostafa,Mansoura,Consumer,Email,2025-10-06
+670,CUS-000670,Salma Sayed,Ismailia,Wholesale,Social Media,2025-06-13
+671,CUS-000671,Laila Samir,Ismailia,Consumer,In-Store,2024-12-17
+672,CUS-000672,Omar Nabil,Giza,Consumer,Referral,2024-03-16
+673,CUS-000673,Adam Fathy,Mansoura,Consumer,Paid Ads,2023-01-19
+674,CUS-000674,Hana Hassan,Mansoura,Consumer,Referral,2022-07-11
+675,CUS-000675,Youssef Fathy,Port Said,Consumer,Organic Search,2021-08-16
+676,CUS-000676,Hana Khaled,Alexandria,Consumer,Paid Ads,2023-08-13
+677,CUS-000677,Amr Samir,Zagazig,Wholesale,Referral,2024-01-11
+678,CUS-000678,Farah Mahmoud,Tanta,Small Business,Organic Search,2024-09-14
+679,CUS-000679,Farah Nabil,Giza,Consumer,Social Media,2023-10-08
+680,CUS-000680,Ziad Sayed,Luxor,Consumer,Organic Search,2025-05-25
+681,CUS-000681,Mariam Khaled,Luxor,Consumer,Organic Search,2022-01-14
+682,CUS-000682,Adam Samir,Giza,Corporate,Referral,2021-03-21
+683,CUS-000683,Laila Adel,Mansoura,Consumer,Email,2023-10-28
+684,CUS-000684,Ali Mahmoud,Ismailia,Consumer,In-Store,2025-03-14
+685,CUS-000685,Karim Fathy,Tanta,Small Business,In-Store,2024-09-07
+686,CUS-000686,Omar Tarek,Suez,Consumer,Social Media,2024-08-04
+687,CUS-000687,Jana Farouk,Port Said,Consumer,Social Media,2024-11-17
+688,CUS-000688,Youssef Mostafa,Giza,Corporate,Email,2021-11-26
+689,CUS-000689,Adam Ibrahim,Alexandria,Small Business,In-Store,2025-10-06
+690,CUS-000690,Mariam Mostafa,Assiut,Consumer,In-Store,2023-11-21
+691,CUS-000691,Salma Nabil,Mansoura,Consumer,In-Store,2021-12-20
+692,CUS-000692,Ziad Sayed,Luxor,Consumer,Organic Search,2023-11-13
+693,CUS-000693,Malek Samir,Assiut,Consumer,Organic Search,2024-10-28
+694,CUS-000694,Ziad Hassan,Cairo,Consumer,In-Store,2023-08-04
+695,CUS-000695,Mariam Fathy,Tanta,Consumer,In-Store,2021-11-12
+696,CUS-000696,Mariam Mostafa,Zagazig,Consumer,Paid Ads,2024-09-30
+697,CUS-000697,Jana Mostafa,Tanta,Consumer,Organic Search,2024-11-18
+698,CUS-000698,Farah Mahmoud,Mansoura,Consumer,In-Store,2023-12-24
+699,CUS-000699,Jana Sayed,Mansoura,Consumer,Email,2023-04-08
+700,CUS-000700,Amr Hassan,Mansoura,Consumer,In-Store,2021-08-25
+701,CUS-000701,Farah Mostafa,Zagazig,Wholesale,Referral,2023-11-02
+702,CUS-000702,Youssef Tarek,Tanta,Consumer,Paid Ads,2021-06-16
+703,CUS-000703,Nour Mahmoud,Mansoura,Consumer,Organic Search,2024-01-31
+704,CUS-000704,Adam Mostafa,Zagazig,Consumer,In-Store,2025-07-29
+705,CUS-000705,Omar Sayed,Assiut,Wholesale,Organic Search,2021-12-09
+706,CUS-000706,Farah Fathy,Zagazig,Consumer,Social Media,2023-12-14
+707,CUS-000707,Youssef Sayed,Suez,Consumer,Paid Ads,2021-04-28
+708,CUS-000708,Farah Tarek,Tanta,Consumer,In-Store,2021-09-21
+709,CUS-000709,Nour Farouk,Giza,Consumer,In-Store,2023-04-19
+710,CUS-000710,Amr Khaled,Cairo,Corporate,Referral,2024-11-08
+711,CUS-000711,Nour Khaled,Zagazig,Consumer,Organic Search,2022-05-09
+712,CUS-000712,Ziad Tarek,Suez,Consumer,Paid Ads,2022-09-29
+713,CUS-000713,Ziad Tarek,Port Said,Small Business,In-Store,2024-11-03
+714,CUS-000714,Youssef Tarek,Giza,Corporate,Social Media,2021-11-09
+715,CUS-000715,Malek Adel,Cairo,Small Business,Social Media,2023-09-04
+716,CUS-000716,Hana Khaled,Suez,Small Business,Paid Ads,2024-10-14
+717,CUS-000717,Karim Nabil,Zagazig,Wholesale,Email,2024-11-18
+718,CUS-000718,Omar Ibrahim,Luxor,Consumer,Organic Search,2024-08-30
+719,CUS-000719,Salma Fathy,Giza,Consumer,Paid Ads,2025-06-06
+720,CUS-000720,Jana Mahmoud,Tanta,Consumer,Organic Search,2021-04-28
+721,CUS-000721,Omar Farouk,Ismailia,Wholesale,Referral,2024-01-19
+722,CUS-000722,Malek Nabil,Suez,Corporate,In-Store,2024-09-07
+723,CUS-000723,Youssef Farouk,Port Said,Consumer,In-Store,2024-02-25
+724,CUS-000724,Jana Hassan,Assiut,Consumer,Email,2021-10-19
+725,CUS-000725,Farah Samir,Ismailia,Small Business,Organic Search,2025-03-15
+726,CUS-000726,Ziad Hassan,Zagazig,Consumer,Paid Ads,2023-07-26
+727,CUS-000727,Adam Sayed,Mansoura,Consumer,Referral,2025-10-26
+728,CUS-000728,Mariam Tarek,Suez,Consumer,Organic Search,2024-03-13
+729,CUS-000729,Ali Ibrahim,Zagazig,Consumer,Referral,2024-06-04
+730,CUS-000730,Ali Fathy,Mansoura,Consumer,Paid Ads,2024-04-06
+731,CUS-000731,Salma Samir,Assiut,Consumer,Email,2024-10-22
+732,CUS-000732,Omar Adel,Assiut,Consumer,Referral,2022-03-31
+733,CUS-000733,Salma Nabil,Cairo,Wholesale,Referral,2021-11-30
+734,CUS-000734,Malek Hassan,Assiut,Small Business,Social Media,2024-12-22
+735,CUS-000735,Amr Khaled,Luxor,Consumer,In-Store,2024-11-18
+736,CUS-000736,Laila Hassan,Cairo,Small Business,Referral,2024-03-18
+737,CUS-000737,Jana Khaled,Zagazig,Consumer,Social Media,2025-05-16
+738,CUS-000738,Adam Hassan,Giza,Consumer,Referral,2024-03-29
+739,CUS-000739,Laila Mahmoud,Suez,Small Business,Social Media,2022-07-27
+740,CUS-000740,Malek Farouk,Giza,Consumer,Social Media,2022-06-21
+741,CUS-000741,Malek Khaled,Port Said,Consumer,Social Media,2021-04-04
+742,CUS-000742,Laila Fathy,Mansoura,Consumer,Social Media,2023-12-08
+743,CUS-000743,Amr Nabil,Cairo,Consumer,Email,2021-07-31
+744,CUS-000744,Hana Hassan,Luxor,Consumer,Social Media,2021-09-27
+745,CUS-000745,Omar Adel,Alexandria,Consumer,Social Media,2021-03-13
+746,CUS-000746,Malek Tarek,Port Said,Consumer,Organic Search,2024-07-02
+747,CUS-000747,Farah Ibrahim,Port Said,Consumer,Referral,2023-02-07
+748,CUS-000748,Farah Fathy,Zagazig,Small Business,Email,2022-08-30
+749,CUS-000749,Farah Mahmoud,Port Said,Consumer,Email,2024-11-26
+750,CUS-000750,Youssef Farouk,Alexandria,Consumer,Paid Ads,2024-12-29
+751,CUS-000751,Karim Tarek,Tanta,Consumer,Organic Search,2023-11-04
+752,CUS-000752,Laila Mostafa,Giza,Consumer,Referral,2022-01-31
+753,CUS-000753,Ali Ibrahim,Ismailia,Consumer,Social Media,2021-10-31
+754,CUS-000754,Laila Mostafa,Tanta,Consumer,Social Media,2021-02-14
+755,CUS-000755,Omar Adel,Ismailia,Small Business,Social Media,2025-12-02
+756,CUS-000756,Hana Mostafa,Suez,Small Business,Paid Ads,2024-11-07
+757,CUS-000757,Omar Mostafa,Ismailia,Consumer,Social Media,2024-05-11
+758,CUS-000758,Jana Farouk,Cairo,Wholesale,Referral,2023-05-15
+759,CUS-000759,Nour Mostafa,Cairo,Consumer,Paid Ads,2023-01-02
+760,CUS-000760,Malek Mahmoud,Suez,Consumer,Organic Search,2025-05-23
+761,CUS-000761,Omar Samir,Giza,Consumer,Referral,2023-02-04
+762,CUS-000762,Youssef Fathy,Luxor,Consumer,Email,2024-01-25
+763,CUS-000763,Nour Samir,Ismailia,Consumer,Organic Search,2023-12-01
+764,CUS-000764,Omar Fathy,Luxor,Consumer,In-Store,2024-02-06
+765,CUS-000765,Farah Farouk,Ismailia,Small Business,Email,2022-12-04
+766,CUS-000766,Jana Farouk,Luxor,Consumer,Referral,2021-02-01
+767,CUS-000767,Hana Nabil,Mansoura,Consumer,Organic Search,2023-04-29
+768,CUS-000768,Hana Samir,Tanta,Small Business,Email,2024-02-19
+769,CUS-000769,Malek Ibrahim,Alexandria,Wholesale,Email,2023-09-14
+770,CUS-000770,Omar Hassan,Mansoura,Consumer,Organic Search,2022-08-18
+771,CUS-000771,Omar Farouk,Zagazig,Consumer,Organic Search,2021-12-06
+772,CUS-000772,Nour Farouk,Suez,Small Business,In-Store,2025-08-18
+773,CUS-000773,Karim Sayed,Giza,Consumer,Organic Search,2024-09-10
+774,CUS-000774,Nour Hassan,Suez,Consumer,Paid Ads,2023-04-09
+775,CUS-000775,Omar Farouk,Suez,Consumer,Referral,2024-11-23
+776,CUS-000776,Nour Ibrahim,Assiut,Wholesale,Organic Search,2021-12-31
+777,CUS-000777,Jana Sayed,Port Said,Consumer,Social Media,2022-05-18
+778,CUS-000778,Nour Farouk,Cairo,Consumer,Email,2021-03-22
+779,CUS-000779,Amr Farouk,Giza,Consumer,In-Store,2023-12-07
+780,CUS-000780,Nour Hassan,Mansoura,Consumer,Organic Search,2022-07-03
+781,CUS-000781,Youssef Tarek,Giza,Consumer,Email,2025-07-10
+782,CUS-000782,Adam Mahmoud,Zagazig,Consumer,Social Media,2021-02-16
+783,CUS-000783,Omar Khaled,Suez,Corporate,Social Media,2022-09-28
+784,CUS-000784,Amr Nabil,Luxor,Consumer,Email,2023-02-14
+785,CUS-000785,Nour Mostafa,Giza,Small Business,Email,2022-09-30
+786,CUS-000786,Ali Farouk,Tanta,Consumer,In-Store,2024-09-03
+787,CUS-000787,Farah Khaled,Port Said,Consumer,Referral,2024-09-16
+788,CUS-000788,Adam Mostafa,Ismailia,Consumer,Social Media,2023-09-10
+789,CUS-000789,Farah Nabil,Mansoura,Consumer,Social Media,2023-04-23
+790,CUS-000790,Karim Farouk,Zagazig,Small Business,Social Media,2024-02-18
+791,CUS-000791,Mariam Mostafa,Luxor,Consumer,In-Store,2023-04-25
+792,CUS-000792,Ziad Mahmoud,Alexandria,Consumer,Referral,2023-11-26
+793,CUS-000793,Salma Hassan,Luxor,Consumer,Email,2022-06-02
+794,CUS-000794,Omar Adel,Giza,Consumer,Social Media,2022-03-18
+795,CUS-000795,Omar Samir,Ismailia,Consumer,Paid Ads,2022-06-14
+796,CUS-000796,Ziad Mahmoud,Cairo,Corporate,In-Store,2023-04-13
+797,CUS-000797,Jana Mostafa,Zagazig,Corporate,Social Media,2023-06-19
+798,CUS-000798,Salma Fathy,Zagazig,Wholesale,Paid Ads,2025-06-06
+799,CUS-000799,Mariam Adel,Cairo,Consumer,Social Media,2024-03-24
+800,CUS-000800,Youssef Hassan,Port Said,Consumer,Paid Ads,2022-05-05
+801,CUS-000801,Amr Khaled,Ismailia,Small Business,Referral,2021-02-07
+802,CUS-000802,Ali Ibrahim,Zagazig,Consumer,Email,2025-09-02
+803,CUS-000803,Jana Ibrahim,Luxor,Consumer,Paid Ads,2022-03-29
+804,CUS-000804,Farah Mostafa,Port Said,Consumer,Social Media,2023-04-15
+805,CUS-000805,Omar Ibrahim,Luxor,Consumer,Email,2022-08-08
+806,CUS-000806,Hana Khaled,Luxor,Small Business,Referral,2021-05-25
+807,CUS-000807,Malek Sayed,Luxor,Wholesale,Organic Search,2023-06-05
+808,CUS-000808,Amr Hassan,Zagazig,Consumer,In-Store,2024-12-04
+809,CUS-000809,Adam Farouk,Luxor,Small Business,Referral,2023-03-25
+810,CUS-000810,Amr Hassan,Alexandria,Consumer,Email,2024-02-24
+811,CUS-000811,Omar Mahmoud,Zagazig,Consumer,In-Store,2022-09-05
+812,CUS-000812,Karim Khaled,Zagazig,Consumer,Organic Search,2021-09-28
+813,CUS-000813,Malek Adel,Luxor,Consumer,Social Media,2024-02-18
+814,CUS-000814,Karim Hassan,Tanta,Consumer,Paid Ads,2022-05-28
+815,CUS-000815,Mariam Ibrahim,Luxor,Consumer,In-Store,2021-08-25
+816,CUS-000816,Karim Sayed,Cairo,Consumer,Email,2025-02-19
+817,CUS-000817,Hana Hassan,Alexandria,Consumer,Referral,2022-05-16
+818,CUS-000818,Farah Mahmoud,Mansoura,Consumer,Social Media,2024-06-21
+819,CUS-000819,Nour Tarek,Tanta,Consumer,Referral,2023-06-02
+820,CUS-000820,Amr Mostafa,Giza,Consumer,Social Media,2023-10-21
+821,CUS-000821,Jana Farouk,Alexandria,Corporate,Email,2025-07-27
+822,CUS-000822,Laila Mahmoud,Assiut,Consumer,Referral,2023-10-20
+823,CUS-000823,Salma Adel,Alexandria,Consumer,Social Media,2024-12-24
+824,CUS-000824,Jana Mostafa,Port Said,Small Business,Referral,2021-01-22
+825,CUS-000825,Amr Samir,Zagazig,Wholesale,Email,2025-08-26
+826,CUS-000826,Nour Hassan,Mansoura,Consumer,Organic Search,2022-02-05
+827,CUS-000827,Youssef Sayed,Alexandria,Consumer,In-Store,2021-04-15
+828,CUS-000828,Farah Adel,Alexandria,Consumer,Referral,2022-01-15
+829,CUS-000829,Jana Nabil,Alexandria,Consumer,Paid Ads,2021-06-03
+830,CUS-000830,Laila Mahmoud,Ismailia,Small Business,Organic Search,2024-11-06
+831,CUS-000831,Mariam Khaled,Giza,Consumer,Social Media,2023-09-12
+832,CUS-000832,Mariam Mostafa,Cairo,Consumer,Email,2024-03-24
+833,CUS-000833,Ziad Adel,Alexandria,Wholesale,Paid Ads,2024-03-19
+834,CUS-000834,Ziad Adel,Ismailia,Consumer,Referral,2025-09-14
+835,CUS-000835,Laila Tarek,Assiut,Consumer,Organic Search,2023-04-24
+836,CUS-000836,Ziad Mostafa,Suez,Consumer,In-Store,2023-07-24
+837,CUS-000837,Laila Farouk,Zagazig,Consumer,Paid Ads,2024-06-15
+838,CUS-000838,Laila Samir,Cairo,Wholesale,Referral,2023-03-21
+839,CUS-000839,Farah Nabil,Ismailia,Small Business,Referral,2021-05-19
+840,CUS-000840,Ziad Ibrahim,Giza,Consumer,Referral,2023-04-08
+841,CUS-000841,Ziad Ibrahim,Mansoura,Consumer,Paid Ads,2021-12-24
+842,CUS-000842,Nour Farouk,Luxor,Small Business,Social Media,2021-12-23
+843,CUS-000843,Jana Nabil,Zagazig,Consumer,In-Store,2024-01-13
+844,CUS-000844,Adam Samir,Alexandria,Small Business,Organic Search,2023-05-19
+845,CUS-000845,Jana Ibrahim,Assiut,Corporate,Organic Search,2025-01-17
+846,CUS-000846,Nour Tarek,Assiut,Consumer,Social Media,2021-08-02
+847,CUS-000847,Ziad Mahmoud,Tanta,Consumer,Referral,2024-02-08
+848,CUS-000848,Ziad Sayed,Luxor,Small Business,In-Store,2023-02-12
+849,CUS-000849,Jana Sayed,Tanta,Corporate,Paid Ads,2025-11-11
+850,CUS-000850,Malek Fathy,Zagazig,Small Business,Paid Ads,2022-02-05
+851,CUS-000851,Nour Ibrahim,Ismailia,Consumer,Email,2025-08-27
+852,CUS-000852,Jana Khaled,Alexandria,Corporate,In-Store,2021-08-02
+853,CUS-000853,Hana Fathy,Cairo,Consumer,Paid Ads,2021-03-05
+854,CUS-000854,Karim Adel,Port Said,Small Business,Social Media,2021-06-23
+855,CUS-000855,Salma Nabil,Giza,Consumer,Social Media,2022-10-12
+856,CUS-000856,Nour Ibrahim,Tanta,Corporate,Social Media,2022-03-16
+857,CUS-000857,Malek Mostafa,Alexandria,Consumer,Referral,2023-11-01
+858,CUS-000858,Jana Ibrahim,Assiut,Consumer,Email,2024-06-17
+859,CUS-000859,Adam Samir,Ismailia,Wholesale,Social Media,2024-07-13
+860,CUS-000860,Youssef Mahmoud,Suez,Consumer,Paid Ads,2025-02-18
+861,CUS-000861,Farah Hassan,Suez,Wholesale,Referral,2023-04-28
+862,CUS-000862,Laila Mahmoud,Mansoura,Consumer,Referral,2022-02-10
+863,CUS-000863,Hana Mahmoud,Luxor,Consumer,Organic Search,2024-01-29
+864,CUS-000864,Laila Samir,Ismailia,Consumer,In-Store,2021-02-04
+865,CUS-000865,Ziad Farouk,Tanta,Consumer,Social Media,2025-05-21
+866,CUS-000866,Mariam Mostafa,Tanta,Consumer,Email,2023-08-05
+867,CUS-000867,Malek Khaled,Mansoura,Consumer,Social Media,2025-03-28
+868,CUS-000868,Laila Nabil,Giza,Consumer,In-Store,2021-09-16
+869,CUS-000869,Youssef Mahmoud,Ismailia,Small Business,Social Media,2025-11-11
+870,CUS-000870,Hana Nabil,Luxor,Small Business,Referral,2023-08-07
+871,CUS-000871,Nour Khaled,Port Said,Consumer,Social Media,2024-07-30
+872,CUS-000872,Amr Ibrahim,Tanta,Small Business,In-Store,2021-09-25
+873,CUS-000873,Adam Tarek,Luxor,Small Business,Email,2025-10-18
+874,CUS-000874,Nour Farouk,Giza,Consumer,Social Media,2025-01-19
+875,CUS-000875,Laila Khaled,Luxor,Consumer,Organic Search,2023-05-25
+876,CUS-000876,Omar Tarek,Giza,Consumer,Paid Ads,2023-07-24
+877,CUS-000877,Adam Khaled,Assiut,Consumer,Email,2025-12-12
+878,CUS-000878,Nour Ibrahim,Suez,Corporate,Social Media,2025-03-22
+879,CUS-000879,Karim Samir,Cairo,Corporate,Social Media,2025-07-08
+880,CUS-000880,Jana Farouk,Tanta,Consumer,Referral,2021-03-10
+881,CUS-000881,Youssef Fathy,Giza,Small Business,Referral,2022-01-05
+882,CUS-000882,Jana Khaled,Ismailia,Consumer,Email,2025-05-08
+883,CUS-000883,Hana Ibrahim,Assiut,Small Business,Referral,2022-09-27
+884,CUS-000884,Laila Adel,Alexandria,Wholesale,Referral,2021-12-15
+885,CUS-000885,Malek Sayed,Giza,Small Business,Email,2024-08-18
+886,CUS-000886,Nour Mostafa,Alexandria,Small Business,Paid Ads,2021-11-30
+887,CUS-000887,Mariam Mahmoud,Luxor,Consumer,Email,2023-08-01
+888,CUS-000888,Hana Tarek,Cairo,Consumer,In-Store,2024-12-27
+889,CUS-000889,Salma Mahmoud,Suez,Small Business,Email,2025-06-07
+890,CUS-000890,Laila Samir,Giza,Corporate,Social Media,2022-04-21
+891,CUS-000891,Salma Mostafa,Luxor,Consumer,In-Store,2021-06-11
+892,CUS-000892,Amr Hassan,Tanta,Corporate,In-Store,2024-02-17
+893,CUS-000893,Farah Adel,Luxor,Small Business,In-Store,2025-12-02
+894,CUS-000894,Mariam Samir,Port Said,Consumer,In-Store,2021-01-01
+895,CUS-000895,Mariam Sayed,Alexandria,Consumer,Email,2025-05-24
+896,CUS-000896,Farah Mahmoud,Assiut,Consumer,Referral,2021-02-01
+897,CUS-000897,Omar Samir,Tanta,Small Business,In-Store,2021-05-14
+898,CUS-000898,Karim Khaled,Assiut,Consumer,Email,2021-08-23
+899,CUS-000899,Jana Khaled,Alexandria,Consumer,Email,2024-11-06
+900,CUS-000900,Youssef Tarek,Zagazig,Consumer,Paid Ads,2025-07-10
+901,CUS-000901,Adam Mahmoud,Alexandria,Consumer,Referral,2023-05-29
+902,CUS-000902,Nour Samir,Port Said,Consumer,Referral,2024-12-16
+903,CUS-000903,Ali Tarek,Cairo,Consumer,Social Media,2022-05-24
+904,CUS-000904,Nour Mahmoud,Luxor,Consumer,Referral,2023-04-03
+905,CUS-000905,Adam Khaled,Zagazig,Consumer,Referral,2023-08-09
+906,CUS-000906,Ali Mahmoud,Mansoura,Small Business,Social Media,2025-03-28
+907,CUS-000907,Malek Samir,Cairo,Wholesale,In-Store,2025-12-27
+908,CUS-000908,Salma Khaled,Cairo,Consumer,Organic Search,2025-01-22
+909,CUS-000909,Omar Tarek,Tanta,Consumer,Referral,2025-08-02
+910,CUS-000910,Amr Sayed,Giza,Consumer,Organic Search,2022-10-28
+911,CUS-000911,Salma Mahmoud,Cairo,Wholesale,In-Store,2022-01-22
+912,CUS-000912,Malek Farouk,Giza,Small Business,Referral,2022-03-05
+913,CUS-000913,Adam Sayed,Giza,Consumer,In-Store,2025-09-07
+914,CUS-000914,Hana Tarek,Luxor,Consumer,Referral,2021-11-09
+915,CUS-000915,Nour Ibrahim,Suez,Consumer,Social Media,2025-06-30
+916,CUS-000916,Hana Tarek,Assiut,Consumer,In-Store,2023-11-17
+917,CUS-000917,Farah Samir,Luxor,Consumer,Email,2022-08-08
+918,CUS-000918,Malek Sayed,Suez,Consumer,Email,2021-06-20
+919,CUS-000919,Adam Fathy,Cairo,Corporate,Email,2024-06-02
+920,CUS-000920,Farah Nabil,Ismailia,Consumer,Email,2022-03-16
+921,CUS-000921,Ziad Farouk,Ismailia,Small Business,Email,2021-08-23
+922,CUS-000922,Jana Tarek,Giza,Consumer,Email,2024-04-11
+923,CUS-000923,Omar Adel,Assiut,Consumer,Referral,2022-12-29
+924,CUS-000924,Salma Hassan,Suez,Small Business,Organic Search,2024-06-12
+925,CUS-000925,Farah Sayed,Cairo,Corporate,Organic Search,2021-07-11
+926,CUS-000926,Laila Ibrahim,Mansoura,Consumer,Email,2021-02-15
+927,CUS-000927,Karim Ibrahim,Alexandria,Consumer,Social Media,2024-06-20
+928,CUS-000928,Salma Sayed,Suez,Small Business,Email,2024-10-17
+929,CUS-000929,Nour Mostafa,Ismailia,Consumer,In-Store,2024-05-11
+930,CUS-000930,Ziad Sayed,Cairo,Corporate,Email,2022-01-09
+931,CUS-000931,Hana Tarek,Tanta,Small Business,Email,2024-02-11
+932,CUS-000932,Ziad Hassan,Luxor,Consumer,Referral,2023-06-01
+933,CUS-000933,Youssef Hassan,Suez,Wholesale,Social Media,2022-12-11
+934,CUS-000934,Karim Adel,Cairo,Small Business,Paid Ads,2023-09-23
+935,CUS-000935,Mariam Fathy,Ismailia,Consumer,Organic Search,2021-10-07
+936,CUS-000936,Adam Samir,Port Said,Wholesale,Organic Search,2022-09-26
+937,CUS-000937,Omar Tarek,Ismailia,Small Business,Organic Search,2025-11-11
+938,CUS-000938,Amr Nabil,Alexandria,Consumer,In-Store,2025-04-22
+939,CUS-000939,Youssef Khaled,Mansoura,Consumer,Organic Search,2023-08-10
+940,CUS-000940,Mariam Hassan,Alexandria,Consumer,In-Store,2023-05-28
+941,CUS-000941,Amr Khaled,Tanta,Wholesale,Social Media,2025-03-24
+942,CUS-000942,Ali Nabil,Ismailia,Consumer,Referral,2021-01-26
+943,CUS-000943,Hana Mahmoud,Ismailia,Consumer,Social Media,2023-09-19
+944,CUS-000944,Ziad Adel,Zagazig,Consumer,Paid Ads,2021-05-26
+945,CUS-000945,Jana Khaled,Giza,Consumer,In-Store,2021-10-06
+946,CUS-000946,Salma Nabil,Ismailia,Consumer,Social Media,2023-06-30
+947,CUS-000947,Omar Mahmoud,Ismailia,Wholesale,Email,2023-12-27
+948,CUS-000948,Malek Samir,Tanta,Consumer,Referral,2021-04-21
+949,CUS-000949,Amr Sayed,Cairo,Consumer,Organic Search,2021-01-23
+950,CUS-000950,Laila Fathy,Zagazig,Consumer,Email,2021-12-05
+951,CUS-000951,Ziad Hassan,Port Said,Consumer,Social Media,2025-08-07
+952,CUS-000952,Amr Khaled,Ismailia,Consumer,Social Media,2025-09-19
+953,CUS-000953,Adam Samir,Tanta,Wholesale,Social Media,2022-08-28
+954,CUS-000954,Ali Mostafa,Zagazig,Small Business,Paid Ads,2025-04-26
+955,CUS-000955,Hana Adel,Assiut,Consumer,Organic Search,2022-02-13
+956,CUS-000956,Ziad Nabil,Assiut,Small Business,Referral,2025-07-31
+957,CUS-000957,Nour Tarek,Zagazig,Corporate,Social Media,2021-04-03
+958,CUS-000958,Nour Ibrahim,Mansoura,Consumer,Email,2025-04-19
+959,CUS-000959,Malek Farouk,Port Said,Consumer,Social Media,2021-01-11
+960,CUS-000960,Nour Mostafa,Cairo,Consumer,Organic Search,2021-07-05
+961,CUS-000961,Mariam Hassan,Ismailia,Small Business,Email,2022-06-26
+962,CUS-000962,Omar Sayed,Zagazig,Consumer,Social Media,2023-12-01
+963,CUS-000963,Adam Farouk,Giza,Consumer,Organic Search,2023-07-15
+964,CUS-000964,Amr Sayed,Tanta,Consumer,In-Store,2022-05-14
+965,CUS-000965,Salma Mahmoud,Giza,Consumer,Social Media,2023-06-05
+966,CUS-000966,Ziad Hassan,Tanta,Consumer,In-Store,2021-09-03
+967,CUS-000967,Omar Sayed,Luxor,Consumer,Paid Ads,2025-03-30
+968,CUS-000968,Salma Sayed,Cairo,Consumer,Social Media,2024-03-31
+969,CUS-000969,Laila Sayed,Port Said,Small Business,Social Media,2024-06-01
+970,CUS-000970,Hana Mahmoud,Luxor,Consumer,Email,2024-07-13
+971,CUS-000971,Omar Samir,Port Said,Consumer,Organic Search,2022-02-27
+972,CUS-000972,Farah Nabil,Alexandria,Consumer,Email,2024-02-14
+973,CUS-000973,Omar Samir,Giza,Small Business,Organic Search,2023-10-04
+974,CUS-000974,Mariam Nabil,Zagazig,Small Business,Organic Search,2022-07-26
+975,CUS-000975,Youssef Mahmoud,Ismailia,Consumer,Organic Search,2025-07-12
+976,CUS-000976,Amr Khaled,Assiut,Consumer,Email,2023-10-14
+977,CUS-000977,Farah Mahmoud,Zagazig,Wholesale,Referral,2023-12-19
+978,CUS-000978,Farah Hassan,Suez,Corporate,Social Media,2023-05-19
+979,CUS-000979,Nour Farouk,Assiut,Small Business,Email,2025-04-22
+980,CUS-000980,Nour Ibrahim,Ismailia,Small Business,In-Store,2023-09-22
+981,CUS-000981,Laila Khaled,Giza,Corporate,Social Media,2025-12-25
+982,CUS-000982,Salma Fathy,Luxor,Consumer,Email,2024-01-19
+983,CUS-000983,Amr Samir,Alexandria,Consumer,In-Store,2021-01-12
+984,CUS-000984,Laila Khaled,Luxor,Wholesale,Social Media,2022-03-15
+985,CUS-000985,Malek Samir,Giza,Small Business,Paid Ads,2025-09-19
+986,CUS-000986,Mariam Adel,Tanta,Small Business,Referral,2025-07-24
+987,CUS-000987,Nour Farouk,Alexandria,Consumer,Email,2025-09-30
+988,CUS-000988,Hana Khaled,Giza,Consumer,Social Media,2022-12-20
+989,CUS-000989,Mariam Hassan,Ismailia,Consumer,Referral,2025-10-15
+990,CUS-000990,Hana Farouk,Cairo,Consumer,Paid Ads,2024-02-29
+991,CUS-000991,Karim Adel,Ismailia,Consumer,Email,2023-02-25
+992,CUS-000992,Omar Tarek,Suez,Consumer,Referral,2023-05-03
+993,CUS-000993,Omar Adel,Cairo,Consumer,Organic Search,2022-01-26
+994,CUS-000994,Salma Nabil,Ismailia,Consumer,Social Media,2022-05-18
+995,CUS-000995,Salma Mostafa,Alexandria,Consumer,Organic Search,2021-09-05
+996,CUS-000996,Nour Tarek,Zagazig,Consumer,In-Store,2023-04-23
+997,CUS-000997,Omar Ibrahim,Cairo,Corporate,Email,2021-08-03
+998,CUS-000998,Ali Samir,Cairo,Corporate,Social Media,2021-12-04
+999,CUS-000999,Salma Tarek,Mansoura,Consumer,Email,2025-09-30
+1000,CUS-001000,Laila Mostafa,Mansoura,Wholesale,In-Store,2024-09-27

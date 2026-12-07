@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIAS Retail 360 | Customer Intelligence 2.0</title>
+<style>
+:root{--navy:#123247;--deep:#0b2738;--teal:#0f8793;--bg:#eef4f7;--ink:#1d3442;--muted:#647987;--white:#fff;--gold:#fff3d5;}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);font-family:Segoe UI,Arial,sans-serif;color:var(--ink);padding:24px}
+.wrap{max-width:1380px;margin:auto} .hero{background:linear-gradient(120deg,var(--deep),#174e66);color:white;border-radius:18px;padding:26px 30px;box-shadow:0 8px 24px #142e3a18}
+.brand{letter-spacing:2px;font-size:11px;font-weight:700;opacity:.8} h1{margin:12px 0 4px;font-size:28px} .sub{opacity:.82;font-size:13px}
+.notice{background:var(--gold);border:1px solid #efd99f;padding:12px 16px;border-radius:10px;margin:14px 0;color:#735a21;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0} .card,.panel{background:white;border-radius:14px;padding:18px;box-shadow:0 4px 18px #122d3d0b}
+.label{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.4px} .value{font-size:25px;font-weight:750;margin-top:8px} .small{color:var(--muted);font-size:11px;margin-top:5px}
+.row{display:grid;grid-template-columns:1.15fr .85fr;gap:14px} .panel h2{font-size:16px;margin:0 0 15px} .barrow{display:grid;grid-template-columns:155px 1fr 72px;gap:12px;align-items:center;margin:12px 0;font-size:12px}
+.track{height:13px;background:#edf2f5;border-radius:10px;overflow:hidden} .fill{height:100%;background:linear-gradient(90deg,#0f8793,#48b7c0);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:12px} th{background:#eaf3f5;color:#244451;text-align:left;padding:10px} td{padding:9px 10px;border-bottom:1px solid #edf1f3} .right{text-align:right;font-variant-numeric:tabular-nums}
+.footer{text-align:center;color:#8798a2;font-size:10px;padding:22px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}body{padding:12px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}h1{font-size:22px}.barrow{grid-template-columns:115px 1fr 55px}}
+</style></head>
+<body><div class="wrap">
+<header class="hero"><div class="brand">BIAS • BUSINESS INTELLIGENCE & ANALYTICS SOLUTIONS</div><h1>Customer Intelligence 2.0</h1><div class="sub">NileMart fictional retail case • RFM snapshot: 2025-12-31 • EGP • Offline portfolio preview</div></header>
+<div class="notice"><b>Portfolio simulation:</b> all customer and transaction data are synthetic. A 90-day inactivity flag is not verified churn, and historical gross profit is not predictive CLV.</div>
+<section class="grid">
+<div class="card"><div class="label">PURCHASING CUSTOMERS</div><div class="value">7,981</div><div class="small">of 8,000 registered customers</div></div>
+<div class="card"><div class="label">REPEAT PURCHASE RATE</div><div class="value">99.0%</div><div class="small">7,899 customers with 2+ distinct orders</div></div>
+<div class="card"><div class="label">90D INACTIVITY FLAGS</div><div class="value">4,725</div><div class="small">59.2% of purchasing customers</div></div>
+<div class="card"><div class="label">HISTORICAL CUSTOMER NET SALES</div><div class="value">EGP 279.1M</div><div class="small">2023–2025 observed period</div></div>
+</section>
+<div class="row">
+<section class="panel"><h2>RFM Customer Segments</h2><div id="rfmBars"></div></section>
+<section class="panel"><h2>Customer Value Snapshot</h2>
+<table><tbody>
+<tr><th>Metric</th><th class="right">Observed result</th></tr>
+<tr><td>Historical Gross Profit</td><td class="right">EGP 87,375,261</td></tr>
+<tr><td>Average Net Sales / Purchasing Customer</td><td class="right">EGP 34,974</td></tr>
+<tr><td>Average Orders / Customer</td><td class="right">6.26</td></tr>
+<tr><td>Average Recency</td><td class="right">171.5 days</td></tr>
+<tr><td>Customers without a purchase</td><td class="right">19</td></tr>
+</tbody></table>
+<div class="small" style="margin-top:12px">The 90-day rule is a re-engagement screen only. Churn requires a business-specific definition.</div>
+</section></div>
+<section class="panel" style="margin-top:14px"><h2>Acquisition Channel Analysis</h2>
+<table><thead><tr><th>Acquisition Source</th><th class="right">Customers</th><th class="right">Customer Share</th><th class="right">Historical Net Sales</th><th class="right">Repeat Rate</th><th class="right">90D Flags</th></tr></thead><tbody id="channelRows"></tbody></table></section>
+<div class="footer">BIAS RETAIL 360 • Customer Intelligence 2.0 • Fictional dataset • Not a real client case</div>
+</div>
+<script>
+const rfm=[{"segment": "Champions", "customers": 1288, "share": 0.16138328530259366, "sales": 71616509.47, "gp": 22755000.95}, {"segment": "Loyal Customers", "customers": 673, "share": 0.08432527252224033, "sales": 33057058.07, "gp": 10243978.59}, {"segment": "Potential Loyalists", "customers": 1567, "share": 0.19634131061270518, "sales": 48312349.42, "gp": 15244177.62}, {"segment": "New Customers", "customers": 338, "share": 0.04235058263375517, "sales": 6277298.41, "gp": 2014448.25}, {"segment": "Cannot Lose Them", "customers": 581, "share": 0.07279789500062649, "sales": 30491328.15, "gp": 9513644.12}, {"segment": "At Risk", "customers": 843, "share": 0.10562586142087457, "sales": 27955437.57, "gp": 8600621.09}, {"segment": "Hibernating", "customers": 1768, "share": 0.22152612454579626, "sales": 36212071.57, "gp": 11279341.21}, {"segment": "Needs Attention", "customers": 923, "share": 0.11564966796140834, "sales": 25201495.08, "gp": 7724049.3}];
+const channels=[{"channel": "Referral", "customers": 1377, "share": 0.17253477007893747, "sales": 48899153.72, "gp": 15295275.25, "repeat": 0.9912854030501089, "inactive": 810}, {"channel": "Paid Ads", "customers": 1363, "share": 0.17078060393434408, "sales": 47693920.45, "gp": 14941910.62, "repeat": 0.983125458547322, "inactive": 789}, {"channel": "In-Store", "customers": 1381, "share": 0.17303596040596417, "sales": 46796920.93, "gp": 14588077.1, "repeat": 0.9905865314989138, "inactive": 829}, {"channel": "Organic Search", "customers": 1316, "share": 0.16489161759178048, "sales": 46266571.96, "gp": 14524975.64, "repeat": 0.9916413373860182, "inactive": 793}, {"channel": "Social Media", "customers": 1307, "share": 0.16376393935597042, "sales": 46349442.02, "gp": 14510443.03, "repeat": 0.9892884468247896, "inactive": 763}, {"channel": "Email", "customers": 1237, "share": 0.1549931086330034, "sales": 43117538.66, "gp": 13514579.49, "repeat": 0.9927243330638642, "inactive": 741}];
+const max=Math.max(...rfm.map(x=>x.customers));
+document.getElementById('rfmBars').innerHTML=rfm.map(x=>`<div class="barrow"><div>${x.segment}</div><div class="track"><div class="fill" style="width:${100*x.customers/max}%"></div></div><div class="right">${x.customers.toLocaleString()}</div></div>`).join('');
+document.getElementById('channelRows').innerHTML=channels.map(x=>`<tr><td>${x.channel}</td><td class="right">${x.customers.toLocaleString()}</td><td class="right">${(x.share*100).toFixed(1)}%</td><td class="right">EGP ${Math.round(x.sales).toLocaleString()}</td><td class="right">${(x.repeat*100).toFixed(1)}%</td><td class="right">${x.inactive.toLocaleString()}</td></tr>`).join('');
+</script>
+</body></html>

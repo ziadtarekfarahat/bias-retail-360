@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIAS | RETAIL 360 — Executive Demo</title>
+<style>
+:root{--navy:#10243a;--blue:#19748f;--cyan:#49b3c5;--ink:#1b2b3a;--muted:#718096;--bg:#f2f6f9;--card:#ffffff;--line:#e4ebf0;--green:#23956b;--amber:#d7952d;--red:#c65c5c}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);font:14px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink)}
+.wrap{max-width:1380px;margin:auto;padding:26px}
+header{background:linear-gradient(115deg,#10243a,#174c66);color:white;padding:26px 30px;border-radius:18px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 12px 30px #10243a18}
+.brand{font-size:13px;letter-spacing:2.2px;color:#a6dce5;font-weight:700} h1{margin:5px 0 4px;font-size:28px} .subtitle{color:#c7d7e1} .filter{background:#ffffff16;border:1px solid #ffffff50;color:white;padding:10px 14px;border-radius:10px;font:inherit;min-width:130px} .filter option{color:#10243a}
+.notice{margin:15px 0 18px;background:#fff7e7;border:1px solid #f1d8a8;border-radius:10px;padding:11px 14px;color:#76551d}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px} .card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:17px 18px;box-shadow:0 3px 14px #18344c08}
+.kpi-label{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.7px} .kpi-value{font-size:26px;font-weight:750;margin:5px 0 0;color:var(--navy)} .kpi-sub{font-size:12px;color:var(--muted);margin-top:4px}
+.panel-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:14px} .panel-title{font-size:15px;font-weight:700;color:var(--navy);margin:0 0 3px} .panel-sub{font-size:12px;color:var(--muted);margin-bottom:14px}
+.chart{width:100%;height:auto;display:block} .legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin-top:8px} .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.bar-row{display:grid;grid-template-columns:145px 1fr 86px;gap:10px;align-items:center;margin:13px 0;font-size:12px} .bar-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#405266} .bar-bg{height:10px;background:#edf2f5;border-radius:20px;overflow:hidden} .bar-fill{height:100%;background:linear-gradient(90deg,#19748f,#49b3c5);border-radius:20px} .bar-val{text-align:right;font-weight:700;color:#33495b}
+.inv-wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap} .donut{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--green) 0 var(--healthy),var(--amber) var(--healthy) 100%);position:relative;flex:none} .donut:after{content:"";position:absolute;inset:26px;border-radius:50%;background:white} .donut-center{position:absolute;z-index:1;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;font-weight:800;color:var(--navy)} .donut-center small{font-weight:500;font-size:10px;color:var(--muted)} .status-list{display:grid;gap:10px;min-width:180px} .status-item{display:flex;justify-content:space-between;gap:24px} .status-name{color:var(--muted)} .status-number{font-weight:700}
+footer{text-align:center;color:#82909c;font-size:11px;padding:22px 5px 10px}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,1fr)}.panel-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{padding:12px}header{display:block;padding:20px}.filter{margin-top:16px}h1{font-size:22px}.grid{grid-template-columns:1fr 1fr;gap:8px}.card{padding:13px}.kpi-value{font-size:20px}.bar-row{grid-template-columns:100px 1fr 72px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><div class="brand">BIAS · BUSINESS INTELLIGENCE & ANALYTICS SOLUTIONS</div><h1>RETAIL 360 | Executive Command Center</h1><div class="subtitle">NileMart fictional retail case · 2023–2025 · Assumed currency: EGP</div></div>
+  <div><div style="font-size:11px;color:#c7d7e1;margin-bottom:6px">SALES PERIOD</div><select id="year" class="filter"><option value="ALL">All years</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option></select></div>
+</header>
+<div class="notice"><strong>Portfolio simulation:</strong> all business and transaction data are synthetic. This offline demo is a preview, not a native Power BI report or evidence of a real client result.</div>
+<section class="grid">
+ <div class="card"><div class="kpi-label">Net Sales</div><div class="kpi-value" id="netSales">—</div><div class="kpi-sub" id="salesPeriod">Selected period</div></div>
+ <div class="card"><div class="kpi-label">Gross Profit</div><div class="kpi-value" id="grossProfit">—</div><div class="kpi-sub">After cost of goods sold</div></div>
+ <div class="card"><div class="kpi-label">Gross Margin</div><div class="kpi-value" id="grossMargin">—</div><div class="kpi-sub">Gross profit ÷ net sales</div></div>
+ <div class="card"><div class="kpi-label">Orders</div><div class="kpi-value" id="orders">—</div><div class="kpi-sub">Distinct order IDs</div></div>
+ <div class="card"><div class="kpi-label">Average Order Value</div><div class="kpi-value" id="aov">—</div><div class="kpi-sub">Net sales ÷ orders</div></div>
+ <div class="card"><div class="kpi-label">Units Sold</div><div class="kpi-value" id="units">—</div><div class="kpi-sub">Total sales quantity</div></div>
+ <div class="card"><div class="kpi-label">Current Stock Value</div><div class="kpi-value" id="stockValue">—</div><div class="kpi-sub">Latest inventory snapshot</div></div>
+ <div class="card"><div class="kpi-label">Low Stock Items</div><div class="kpi-value" id="lowStock">—</div><div class="kpi-sub" id="snapshotDate">—</div></div>
+</section>
+<section class="panel-grid">
+ <div class="card"><h2 class="panel-title">Monthly Net Sales Trend</h2><div class="panel-sub">Monthly sales after discounts · interactive year filter</div><svg id="salesChart" class="chart" viewBox="0 0 760 250" role="img" aria-label="Monthly net sales chart"></svg><div class="legend"><span><i class="dot" style="background:#19748f"></i>Net sales</span><span><i class="dot" style="background:#49b3c5"></i>Monthly trend</span></div></div>
+ <div class="card"><h2 class="panel-title">Inventory Health</h2><div class="panel-sub">Latest snapshot at branch × product level</div><div class="inv-wrap"><div class="donut" id="donut"><div class="donut-center"><span id="stockCount">7,500</span><small>SKU × branch</small></div></div><div class="status-list"><div class="status-item"><span class="status-name">Healthy</span><span class="status-number" id="healthy">—</span></div><div class="status-item"><span class="status-name">Low stock</span><span class="status-number" id="low">—</span></div><div class="status-item"><span class="status-name">Out of stock</span><span class="status-number" id="out">—</span></div><div class="status-item"><span class="status-name">Closing units</span><span class="status-number" id="closingUnits">—</span></div></div></div></div>
+</section>
+<section class="panel-grid">
+ <div class="card"><h2 class="panel-title">Net Sales by Branch</h2><div class="panel-sub">All-period ranking · top-performing branches</div><div id="branchBars"></div></div>
+ <div class="card"><h2 class="panel-title">Net Sales by Product Category</h2><div class="panel-sub">All-period category contribution</div><div id="categoryBars"></div></div>
+</section>
+<footer>BIAS RETAIL 360 · Synthetic dataset · Prepared for portfolio demonstration · Opened locally without internet</footer>
+</div>
+<script>
+const DATA={"monthly": [{"month": "2023-01", "sales": 7453030.67, "profit": 2332624.72, "orders": 1358, "units": 4642, "gross": 7814484.46, "discounts": 361453.79}, {"month": "2023-02", "sales": 7097918.09, "profit": 2019169.78, "orders": 1316, "units": 4685, "gross": 7441908.32, "discounts": 343990.23}, {"month": "2023-03", "sales": 8011867.08, "profit": 2501915.89, "orders": 1473, "units": 5055, "gross": 8420202.01, "discounts": 408334.93}, {"month": "2023-04", "sales": 7172832.98, "profit": 2195774.68, "orders": 1300, "units": 4545, "gross": 7539008.66, "discounts": 366175.68}, {"month": "2023-05", "sales": 8225925.95, "profit": 2575998.26, "orders": 1447, "units": 5126, "gross": 8639000.93, "discounts": 413074.98}, {"month": "2023-06", "sales": 7084451.26, "profit": 1968267.4, "orders": 1318, "units": 4657, "gross": 7459107.02, "discounts": 374655.76}, {"month": "2023-07", "sales": 8194892.29, "profit": 2544378.75, "orders": 1455, "units": 5092, "gross": 8624656.35, "discounts": 429764.06}, {"month": "2023-08", "sales": 7494907.1, "profit": 2326994.97, "orders": 1320, "units": 4727, "gross": 7875047.97, "discounts": 380140.87}, {"month": "2023-09", "sales": 7230797.61, "profit": 2209564.88, "orders": 1380, "units": 4583, "gross": 7616018.52, "discounts": 385220.91}, {"month": "2023-10", "sales": 7920955.56, "profit": 2441368.04, "orders": 1429, "units": 4953, "gross": 8337174.36, "discounts": 416218.8}, {"month": "2023-11", "sales": 8209499.78, "profit": 2920678.61, "orders": 1383, "units": 4784, "gross": 8651038.69, "discounts": 441538.91}, {"month": "2023-12", "sales": 8675142.73, "profit": 3129498.18, "orders": 1436, "units": 5080, "gross": 9110144.68, "discounts": 435001.95}, {"month": "2024-01", "sales": 7881292.26, "profit": 2390599.07, "orders": 1442, "units": 4983, "gross": 8315177.54, "discounts": 433885.28}, {"month": "2024-02", "sales": 7429523.44, "profit": 2068669.36, "orders": 1360, "units": 4807, "gross": 7812232.9, "discounts": 382709.46}, {"month": "2024-03", "sales": 7636377.62, "profit": 2354234.22, "orders": 1428, "units": 4805, "gross": 8031382.1, "discounts": 395004.48}, {"month": "2024-04", "sales": 8004529.24, "profit": 2474480.82, "orders": 1388, "units": 4901, "gross": 8399170.72, "discounts": 394641.48}, {"month": "2024-05", "sales": 7492776.98, "profit": 2333144.61, "orders": 1344, "units": 4665, "gross": 7868347.46, "discounts": 375570.48}, {"month": "2024-06", "sales": 7716242.49, "profit": 2126115.1, "orders": 1427, "units": 4996, "gross": 8113018.32, "discounts": 396775.83}, {"month": "2024-07", "sales": 7625751.79, "profit": 2326602.04, "orders": 1367, "units": 4889, "gross": 8013477.98, "discounts": 387726.19}, {"month": "2024-08", "sales": 7496833.57, "profit": 2290260.16, "orders": 1371, "units": 4743, "gross": 7900653.43, "discounts": 403819.86}, {"month": "2024-09", "sales": 7326841.11, "profit": 2225570.78, "orders": 1368, "units": 4750, "gross": 7714914.59, "discounts": 388073.48}, {"month": "2024-10", "sales": 8137963.75, "profit": 2506211.23, "orders": 1467, "units": 5134, "gross": 8568545.17, "discounts": 430581.42}, {"month": "2024-11", "sales": 8134319.93, "profit": 2937764.7, "orders": 1356, "units": 4789, "gross": 8540529.57, "discounts": 406209.64}, {"month": "2024-12", "sales": 8649965.74, "profit": 3135320.29, "orders": 1393, "units": 4912, "gross": 9094684.86, "discounts": 444719.12}, {"month": "2025-01", "sales": 7789508.08, "profit": 2390354.72, "orders": 1361, "units": 4943, "gross": 8197140.22, "discounts": 407632.14}, {"month": "2025-02", "sales": 6591780.49, "profit": 1861745.98, "orders": 1253, "units": 4305, "gross": 6922304.66, "discounts": 330524.17}, {"month": "2025-03", "sales": 7921660.7, "profit": 2445202.6, "orders": 1422, "units": 5069, "gross": 8347169.32, "discounts": 425508.62}, {"month": "2025-04", "sales": 7402488.24, "profit": 2246711.16, "orders": 1384, "units": 4719, "gross": 7796629.6, "discounts": 394141.36}, {"month": "2025-05", "sales": 7912693.52, "profit": 2438693.68, "orders": 1434, "units": 4906, "gross": 8308003.84, "discounts": 395310.32}, {"month": "2025-06", "sales": 7644386.45, "profit": 2152948.87, "orders": 1454, "units": 5078, "gross": 8028088.53, "discounts": 383702.08}, {"month": "2025-07", "sales": 8129801.31, "profit": 2501482.36, "orders": 1441, "units": 5020, "gross": 8549880.02, "discounts": 420078.71}, {"month": "2025-08", "sales": 7368057.89, "profit": 2244112.71, "orders": 1311, "units": 4575, "gross": 7753613.57, "discounts": 385555.68}, {"month": "2025-09", "sales": 7830896.47, "profit": 2418027.37, "orders": 1393, "units": 4851, "gross": 8222805.79, "discounts": 391909.32}, {"month": "2025-10", "sales": 8056688.85, "profit": 2501646.28, "orders": 1460, "units": 5060, "gross": 8478439.59, "discounts": 421750.74}, {"month": "2025-11", "sales": 7936206.18, "profit": 2868932.82, "orders": 1338, "units": 4657, "gross": 8338003.23, "discounts": 401797.05}, {"month": "2025-12", "sales": 8234740.54, "profit": 2970196.04, "orders": 1423, "units": 4829, "gross": 8647542.15, "discounts": 412801.61}], "branches": [{"name": "Nasr City Main", "sales": 34258988.51, "profit": 10677935.31, "margin": 31.17}, {"name": "Alexandria Central", "sales": 25241612.63, "profit": 7903919.93, "margin": 31.31}, {"name": "Heliopolis Branch", "sales": 22308131.96, "profit": 7000995.07, "margin": 31.38}, {"name": "Maadi Branch", "sales": 21858022.34, "profit": 6859389.34, "margin": 31.38}, {"name": "6th October Branch", "sales": 19827239.44, "profit": 6173006.95, "margin": 31.13}, {"name": "Dokki Branch", "sales": 19623403.98, "profit": 6134004.25, "margin": 31.26}, {"name": "Assiut Branch", "sales": 18940004.02, "profit": 5932947.94, "margin": 31.32}, {"name": "Luxor Branch", "sales": 17226218.4, "profit": 5392255.54, "margin": 31.3}, {"name": "Mansoura Branch", "sales": 16778164.29, "profit": 5295336.07, "margin": 31.56}, {"name": "Tanta Branch", "sales": 16334325.71, "profit": 5134216.94, "margin": 31.43}, {"name": "Smouha Branch", "sales": 16144639.97, "profit": 5020417.16, "margin": 31.1}, {"name": "Ismailia Branch", "sales": 13620676.03, "profit": 4243201.04, "margin": 31.15}, {"name": "Zagazig Branch", "sales": 13388424.24, "profit": 4185340.58, "margin": 31.26}, {"name": "Suez Branch", "sales": 12205221.7, "profit": 3839432.95, "margin": 31.46}, {"name": "Port Said Branch", "sales": 11368474.52, "profit": 3582862.06, "margin": 31.52}], "categories": [{"name": "Electronics", "sales": 61829208.95, "profit": 19405638.3, "margin": 31.39}, {"name": "Home & Kitchen", "sales": 57150978.4, "profit": 17749592.07, "margin": 31.06}, {"name": "Fashion", "sales": 54844311.59, "profit": 17596794.38, "margin": 32.08}, {"name": "Grocery", "sales": 53222978.8, "profit": 16195133.77, "margin": 30.43}, {"name": "Beauty", "sales": 52076070.0, "profit": 16428102.61, "margin": 31.55}], "annual": [{"year": "2023", "sales": 92772221.1, "profit": 29166234.16, "orders": 16615}, {"year": "2024", "sales": 93532417.92, "profit": 29168972.38, "orders": 16711}, {"year": "2025", "sales": 92818908.72, "profit": 29040054.59, "orders": 16674}], "inventory": {"healthy": 7075, "low": 425, "out": 0, "units": 191473, "value": 210316968.33, "date": "2025-12-01"}};
+const money=n=>"EGP "+new Intl.NumberFormat("en-US",{maximumFractionDigits:0}).format(n);
+const num=n=>new Intl.NumberFormat("en-US",{maximumFractionDigits:0}).format(n);
+function activeMonths(){const y=document.getElementById("year").value;return DATA.monthly.filter(x=>y==="ALL"||x.month.startsWith(y));}
+function renderLine(rows){
+ const svg=document.getElementById("salesChart"), W=760,H=250,L=58,R=18,T=12,B=35;
+ const vals=rows.map(x=>x.sales), max=Math.max(...vals,1), min=0;
+ const x=i=>L+(rows.length<=1?0:i*(W-L-R)/(rows.length-1));
+ const y=v=>H-B-(v-min)/(max-min||1)*(H-T-B);
+ let grid="",labels="";
+ for(let j=0;j<5;j++){let v=max*j/4,yy=y(v);grid+=`<line x1="${L}" y1="${yy}" x2="${W-R}" y2="${yy}" stroke="#e8eef2"/><text x="${L-9}" y="${yy+4}" text-anchor="end" font-size="10" fill="#82909c">${(v/1000000).toFixed(0)}m</text>`;}
+ const points=rows.map((d,i)=>`${x(i)},${y(d.sales)}`).join(" ");
+ const area=`${L},${H-B} ${points} ${x(rows.length-1)},${H-B}`;
+ for(let i=0;i<rows.length;i++)if(i%Math.max(1,Math.ceil(rows.length/8))===0||i===rows.length-1)labels+=`<text x="${x(i)}" y="${H-9}" text-anchor="middle" font-size="10" fill="#82909c">${rows[i].month}</text>`;
+ svg.innerHTML=`${grid}<polygon points="${area}" fill="#49b3c5" opacity=".13"/><polyline points="${points}" fill="none" stroke="#19748f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>${rows.map((d,i)=>`<circle cx="${x(i)}" cy="${y(d.sales)}" r="2.8" fill="#19748f"/>`).join("")}${labels}`;
+}
+function bars(target,rows,nameKey,valueKey){
+ const el=document.getElementById(target),max=Math.max(...rows.map(x=>x[valueKey]),1);
+ el.innerHTML=rows.map(r=>`<div class="bar-row"><div class="bar-label" title="${r[nameKey]}">${r[nameKey]}</div><div class="bar-bg"><div class="bar-fill" style="width:${r[valueKey]/max*100}%"></div></div><div class="bar-val">${money(r[valueKey]).replace("EGP ","")}</div></div>`).join("");
+}
+function render(){
+ const rows=activeMonths(), totals=rows.reduce((a,x)=>({sales:a.sales+x.sales,profit:a.profit+x.profit,orders:a.orders+x.orders,units:a.units+x.units}),{sales:0,profit:0,orders:0,units:0});
+ document.getElementById("netSales").textContent=money(totals.sales);
+ document.getElementById("grossProfit").textContent=money(totals.profit);
+ document.getElementById("grossMargin").textContent=(totals.sales?totals.profit/totals.sales*100:0).toFixed(1)+"%";
+ document.getElementById("orders").textContent=num(totals.orders);
+ document.getElementById("aov").textContent=money(totals.orders?totals.sales/totals.orders:0);
+ document.getElementById("units").textContent=num(totals.units);
+ document.getElementById("salesPeriod").textContent=rows.length?rows[0].month+" to "+rows[rows.length-1].month:"No data";
+ document.getElementById("stockValue").textContent=money(DATA.inventory.value);
+ document.getElementById("lowStock").textContent=num(DATA.inventory.low);
+ document.getElementById("snapshotDate").textContent="Snapshot: "+DATA.inventory.date;
+ document.getElementById("healthy").textContent=num(DATA.inventory.healthy);
+ document.getElementById("low").textContent=num(DATA.inventory.low);
+ document.getElementById("out").textContent=num(DATA.inventory.out);
+ document.getElementById("closingUnits").textContent=num(DATA.inventory.units);
+ document.getElementById("stockCount").textContent=num(DATA.inventory.healthy+DATA.inventory.low+DATA.inventory.out);
+ const pct=(DATA.inventory.healthy/(DATA.inventory.healthy+DATA.inventory.low+DATA.inventory.out))*100;
+ document.getElementById("donut").style.setProperty("--healthy",pct+"%");
+ renderLine(rows);
+}
+bars("branchBars",DATA.branches.slice(0,8),"name","sales");
+bars("categoryBars",DATA.categories,"name","sales");
+document.getElementById("year").addEventListener("change",render);
+render();
+</script>
+</body></html>

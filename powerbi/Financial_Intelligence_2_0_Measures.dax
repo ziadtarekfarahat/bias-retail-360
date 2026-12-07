@@ -1,0 +1,37 @@
+-- BIAS RETAIL 360 | Financial Intelligence 2.0
+-- Assumes a star schema with FactSales related to Date dimension.
+-- Review table and column names against the imported model before pasting.
+
+Net Sales := SUM ( FactSales[NetSales] )
+
+Gross Sales := SUM ( FactSales[GrossSales] )
+
+Total Discounts := SUM ( FactSales[DiscountAmount] )
+
+COGS := SUM ( FactSales[COGS] )
+
+Gross Profit := [Net Sales] - [COGS]
+
+Gross Margin % := DIVIDE ( [Gross Profit], [Net Sales] )
+
+Discount Rate % := DIVIDE ( [Total Discounts], [Gross Sales] )
+
+COGS % of Net Sales := DIVIDE ( [COGS], [Net Sales] )
+
+Sales Previous Year :=
+CALCULATE ( [Net Sales], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Sales YoY % :=
+DIVIDE ( [Net Sales] - [Sales Previous Year], [Sales Previous Year] )
+
+-- Scenario measures: create a disconnected What-if parameter or a numeric
+-- assumption table for OpEx Rate before using the measures below.
+Assumed OpEx Rate % := SELECTEDVALUE ( 'OpEx Scenario'[OpEx Rate], 0.18 )
+
+Assumed Operating Expenses := [Net Sales] * [Assumed OpEx Rate %]
+
+Operating Result Before Finance, Tax & D&A :=
+[Gross Profit] - [Assumed Operating Expenses]
+
+Operating Result Margin % :=
+DIVIDE ( [Operating Result Before Finance, Tax & D&A], [Net Sales] )
